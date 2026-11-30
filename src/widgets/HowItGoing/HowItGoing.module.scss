@@ -221,6 +221,39 @@
   }
 }
 
+.facts {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.factsItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.factsLabel {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7a8a86;
+}
+
+.factsValue,
+.factsList {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #315a51;
+}
+
+.factsList {
+  padding-left: 1.15rem;
+}
+
 .programTitle {
   font-size: 2rem;
   color: var(--color-emerald);
@@ -505,6 +538,31 @@
     height: clamp(220px, 42vw, 280px);
     border: none;
     vertical-align: bottom;
+  }
+
+  &__mapPlaceholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: clamp(220px, 42vw, 280px);
+    background:
+      linear-gradient(180deg, rgba(49, 90, 81, 0.08), rgba(49, 90, 81, 0.16));
+  }
+
+  &__mapButton {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 18px;
+    background: var(--color-emerald);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      filter: brightness(1.08);
+    }
   }
 
   &__mapNote {

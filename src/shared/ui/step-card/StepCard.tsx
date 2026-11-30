@@ -83,10 +83,15 @@ const StepCard = ({
   routeSummary,
   mapEmbedSrc,
   mapQuery,
+  titleContent,
+  descContent,
+  routeContent,
+  placeContent,
   isOpen: isOpenControlled,
   onToggle,
 }: StepCardType) => {
   const [internalOpen, setInternalOpen] = useState(id === 0);
+  const [mapRequested, setMapRequested] = useState(false);
   const isControlled = isOpenControlled !== undefined && onToggle !== undefined;
   const isVisible = isControlled ? isOpenControlled : internalOpen;
 
@@ -116,7 +121,7 @@ const StepCard = ({
         role="button"
         aria-expanded={isVisible}
       >
-        <h3 className={styles.tourInfo__title}>{title}</h3>
+        <h3 className={styles.tourInfo__title}>{titleContent ?? title}</h3>
 
         <div
           className={`${styles.questionToggle} ${
@@ -147,7 +152,7 @@ const StepCard = ({
               </span>
             </div>
 
-            <p className={styles.tourInfo__description}>{desc}</p>
+            <p className={styles.tourInfo__description}>{descContent ?? desc}</p>
 
             {showRouteBlock && (
               <div className={styles.tourInfo__routeBlock}>
@@ -157,20 +162,31 @@ const StepCard = ({
                       <MapTrifold size={18} />
                     </span>
                     <span className={styles.tourInfo__label}>
-                      <strong>Route:</strong> {routeSummary}
+                      <strong>Route:</strong> {routeContent ?? routeSummary}
                     </span>
                   </div>
                 )}
                 {iframeSrc && (
                   <div className={styles.tourInfo__map}>
-                    <iframe
-                      title={`Map — ${title}`}
-                      src={iframeSrc}
-                      className={styles.tourInfo__mapFrame}
-                      loading="lazy"
-                      referrerPolicy="no-referrer-when-downgrade"
-                      allowFullScreen
-                    />
+                    {mapRequested ? (
+                      <iframe
+                        title={`Map — ${title}`}
+                        src={iframeSrc}
+                        className={styles.tourInfo__mapFrame}
+                        referrerPolicy="no-referrer-when-downgrade"
+                        allowFullScreen
+                      />
+                    ) : (
+                      <div className={styles.tourInfo__mapPlaceholder}>
+                        <button
+                          type="button"
+                          className={styles.tourInfo__mapButton}
+                          onClick={() => setMapRequested(true)}
+                        >
+                          Show map
+                        </button>
+                      </div>
+                    )}
                     <p className={styles.tourInfo__mapNote}>
                       Open in{" "}
                       <a
@@ -192,7 +208,7 @@ const StepCard = ({
                 <House size={18} />
               </span>
               <span className={styles.tourInfo__label}>
-                <strong>Accommodation:</strong> {place}
+                <strong>Accommodation:</strong> {placeContent ?? place}
               </span>
             </div>
           </div>

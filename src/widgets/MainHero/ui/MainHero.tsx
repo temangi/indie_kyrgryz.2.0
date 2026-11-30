@@ -1,10 +1,11 @@
 import styles from "../MainHero.module.scss";
 import Image, { StaticImageData } from "next/image";
 import logo from "@/public/images/whiteLogo.png";
+import type { ReactNode } from "react";
 
 type MainHeroProps = {
   title: string;
-  unTitle?: string;
+  unTitle?: ReactNode;
   img: StaticImageData;
   /** Optional id on the main heading (e.g. skip links, in-page anchors). */
   titleId?: string;
