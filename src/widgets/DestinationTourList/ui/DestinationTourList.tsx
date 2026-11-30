@@ -40,7 +40,7 @@ function DestinationTourList() {
     );
   }
 
-  const { arr, title, desc, geography, imgs, slug: tourSlug } = currentTour;
+  const { arr, title, lead, desc, geography, imgs, slug: tourSlug } = currentTour;
   const seoIntro = getDestinationSeoIntro(tourSlug);
 
   return (
@@ -58,6 +58,7 @@ function DestinationTourList() {
             <div className={styles.destination__contentText}>
               <header className={styles.destination__header}>
                 <h1 className={styles.destination__title}>{title}</h1>
+                {lead ? <p className={styles.destination__lead}>{lead}</p> : null}
                 <p className={styles.destination__description}>{desc}</p>
                 {seoIntro ? (
                   <MiniSeoIntro
@@ -74,7 +75,7 @@ function DestinationTourList() {
 
               <article className={styles.destination__highlights}>
                 <h2 className={styles.destination__subtitle}>
-                  What You Can See?
+                  What you can see
                 </h2>
                 <div className={styles.destination__highlightsList}>
                   {arr.map((el, index) => (

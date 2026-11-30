@@ -92,7 +92,7 @@ const AboutPage = () => {
         <div className={styles.cta}>
           <h3>Ready to plan your trip?</h3>
           <p>Tell us where you want to go and we will build your route.</p>
-          <Link href="/#application" className={styles.button}>
+          <Link href="/tours#application" className={styles.button}>
             Create a custom tour
           </Link>
         </div>

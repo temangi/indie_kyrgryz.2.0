@@ -7,7 +7,7 @@ function BookTour() {
   const openModal = useModalStore((state) => state.openModal);
   return (
     <button className={styles.mainButton} onClick={() => openModal()}>
-      BOOK THIS TOUR
+      Book this tour
     </button>
   );
 }

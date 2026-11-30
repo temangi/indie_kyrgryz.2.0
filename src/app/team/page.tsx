@@ -147,7 +147,7 @@ const TeamPage = () => {
               Tell us your dates and interests — we will build a route around you.
             </p>
           </div>
-          <Link href="/#application" className={styles.button}>
+          <Link href="/tours#application" className={styles.button}>
             Create a custom tour
           </Link>
         </aside>

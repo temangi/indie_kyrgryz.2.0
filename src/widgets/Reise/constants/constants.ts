@@ -15,7 +15,7 @@ export const destiontaionTour = [
   {
     id : 2,
     img: yssykKul,
-    title: "Issyk-kul",
+    title: "Issyk-Kul",
     href: "destination",
     slug : "issyk-kul",
     day : "Iconic"
@@ -23,7 +23,7 @@ export const destiontaionTour = [
   {
     id : 3,
     img: songKul,
-    title: "Song-kul",
+    title: "Song-Kul",
     slug : "song-kul",
     href: "destination",
     day : "Highland"

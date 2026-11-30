@@ -70,7 +70,7 @@ export const TourInfo = ({
       <TourBookingScope tourName={tour} />
       <div className="container">
         <div className={styles.mainContent}>
-          <h2 className={styles.title}>TOUR ESSENTIALS</h2>
+          <h2 className={styles.title}>Tour essentials</h2>
 
           {dateGroups.length > 0 && (
             <section className={styles.datesPanel} aria-label="Available dates">
@@ -97,17 +97,17 @@ export const TourInfo = ({
             <article className={styles.infoCard}>
               <aside className={styles.duration}>
                 <div className={styles.durationItem}>
-                  <p className={styles.label}>duration:</p>
+                  <p className={styles.label}>Duration</p>
                   <span className={styles.value}>{duration}</span>
                 </div>
 
                 <div className={styles.durationItem}>
-                  <p className={styles.label}>ROUTE DISTANCE:</p>
+                  <p className={styles.label}>Route distance</p>
                   <span className={styles.value}>{route} <small>(round trip)</small></span>
                 </div>
 
                 <div className={styles.durationItem}>
-                  <p className={styles.label}>PRICE:</p>
+                  <p className={styles.label}>Price</p>
                   <span className={styles.value}>{price}</span>
                 </div>
               </aside>

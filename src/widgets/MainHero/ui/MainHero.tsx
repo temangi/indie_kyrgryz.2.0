@@ -26,15 +26,14 @@ const MainHero = ({ title, unTitle, img, titleId, listingFormat, imageAlt }: Mai
         sizes="100vw"
         className={styles.main__bg}
       />
-      <div className={styles.main__logo}>
-        <Image
-          src={logo}
-          sizes="200px"
-          alt="Indie Kyrgyz Travel logo"
-          style={{ width: "100%", height: "auto" }}
-        />
-      </div>
       <div className={styles.main__content}>
+        <div className={styles.main__logo}>
+          <Image
+            src={logo}
+            sizes="190px"
+            alt="Indie Kyrgyz Travel logo"
+          />
+        </div>
         <h1 className={styles.main__title} id={titleId}>
           {title}
         </h1>

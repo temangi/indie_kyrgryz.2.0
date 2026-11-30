@@ -1,7 +1,6 @@
 import { MainHero } from "../../widgets/MainHero";
 import { Tours } from "../../widgets/Tours";
 import { Info } from "../../widgets/Info";
-import { Application } from "../../widgets/Application";
 import { Reise } from "../../widgets/Reise";
 import { Team } from "../../widgets/Team";
 import { FAQ } from "../../widgets/FAQ";
@@ -22,7 +21,6 @@ Summer 2026 — limited departures; book when you’re ready.`}
       />
       <Tours />
       <Info />
-      <Application />
       <Reise />
       <Team />
       <Reviews />

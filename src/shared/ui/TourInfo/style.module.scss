@@ -68,8 +68,7 @@
 
       .label {
         font-size: 0.875rem;
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
+        letter-spacing: 0.01em;
         color: #7a8a86; // Более мягкий цвет для подписи
         margin: 0;
       }
@@ -111,8 +110,7 @@
   margin: 0;
   font-size: 0.875rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.01em;
   color: #7a8a86;
 }
 
@@ -192,7 +190,6 @@
     border: none;
     border-radius: 12px;
     cursor: pointer;
-    text-transform: uppercase;
     font-weight: 700;
     font-size: 1.1rem;
     letter-spacing: 1px;

@@ -16,7 +16,8 @@ import sonKul4 from "@/public/images/son-kul/s4.webp";
 import sonKul5 from "@/public/images/son-kul/s5.webp";
 
 const kelSui = {
-  title: "Kel-Suu, a remote mountain lake in Kyrgyzstan",
+  title: "Kel-Suu",
+  lead: "A remote mountain lake in Kyrgyzstan",
   slug: "kel-suu",
   desc: `Kel-Suu, also known as Kol-Tetiri, is one of the most isolated and visually striking
 destinations in Kyrgyzstan. Hidden deep in the mountains near the Chinese border, this
@@ -97,8 +98,8 @@ connection with untouched nature.`,
   imgs: [kelSuu1, kelSuu2, kelSuu3, kelSuu4, kelSuu5, kelSuu6],
 };
 const issykKul = {
-  title: `Issyk-Kul — One of the Best Travel Destinations in
-Central Asia`,
+  title: "Issyk-Kul",
+  lead: "One of the best travel destinations in Central Asia",
   slug: "issyk-kul",
   desc: `Issyk-Kul is a place where mountains reflect in crystal-clear water, canyons stretch beyond
 the horizon, and nomadic culture is still alive. This region offers a rare combination of
@@ -199,7 +200,8 @@ seeking deeper, more meaningful adventures.`,
   imgs: [yssykKul1, yssykKul2, yssykKul3, yssykKul4, yssykKul5],
 };
 const songKul = {
-  title: `Song-Kul — The Heart of Nomadic Kyrgyzstan`,
+  title: "Song-Kul",
+  lead: "The heart of nomadic Kyrgyzstan",
   slug: "song-kul",
   desc: `Song-Kul is the true heart of nomadic Kyrgyzstan. A vast high-altitude lake surrounded by
 endless pastures, mountains, and silence, where the traditional nomadic way of life is not a
@@ -271,8 +273,8 @@ region.`,
   imgs: [sonKul1, sonKul2, sonKul3, sonKul4, sonKul5],
 };
 const nomadGames = {
-  title: `World Nomad Games — the Living Heart of Nomadic
-Culture`,
+  title: "World Nomad Games",
+  lead: "The living heart of nomadic culture",
   slug: "world-nomad-games",
   desc: `Some events cannot be fully understood through photos or videos.
 The World Nomad Games are exactly that kind of experience. They are not just

@@ -9,7 +9,7 @@ const Reise = () => {
     <section id="reise" className={styles.reise}>
       <div className="container">
         <header className={styles.header}>
-          <h2 className={styles.title}>WHAT TO SEE?</h2>
+          <h2 className={styles.title}>What to see</h2>
         </header> 
       </div>
       <div className={styles.content}>

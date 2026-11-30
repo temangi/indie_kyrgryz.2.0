@@ -14,7 +14,6 @@ import { ArrowRight } from "@phosphor-icons/react/ArrowRight";
 import { BackButton } from "@/src/shared/ui/btnBack/btnBack";
 import { Props } from "@/src/pages/tourDetail/page";
 import BookTour from "@/src/shared/ui/BookTour/BookTour";
-import { CreateCustomTourCta } from "@/src/shared/ui/CreateCustomTourCta";
 import { getTourSeoIntro } from "@/src/shared/seo/detailPageSeoCopy";
 import { MiniSeoIntro } from "@/src/shared/ui/MiniSeoIntro/MiniSeoIntro";
 
@@ -114,7 +113,6 @@ const HowItGoing = ({ slug }: Props) => {
                 ))}
               </div>
             </aside>
-            <CreateCustomTourCta className={styles.tourDetails__ctaRow} />
           </div>
         </div>
       </section>

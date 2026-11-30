@@ -221,7 +221,7 @@ const SignTour = ({ title, tour: tourProp, description }: SignTourProps) => {
           {isCustomMode
             ? "Create your tour"
             : resolvedTour
-              ? "Book this Tour:"
+              ? "Book this tour"
               : title}
         </p>
         <p className={styles.description}>
