@@ -65,7 +65,7 @@ export const TOUR_META: Record<string, PageMeta> = {
   "song-kul": {
     title: "3-Day Song-Kul Horse Trek Tour | Indie Kyrgyz Travel",
     description:
-      "3-day Song-Kul tour from $470: pastures at 3,016 m, nomadic yurt nights, and horseback riding, starting and ending in Bishkek with a local guide.",
+      "3-day Song-Kul horse trek from $470: ride from Kyzart through the Kilemche Valley to Song-Kul Lake, two yurt nights, and a return to Bishkek.",
   },
   "altyn-arashan": {
     title: "4-Day Altyn-Arashan and Ala-Kul Trek | Indie Kyrgyz Travel",
@@ -101,9 +101,9 @@ export const DESTINATION_META: Record<string, PageMeta> = {
       "Issyk-Kul is Kyrgyzstan’s great mountain lake, where ridges reflect in the water: south-shore canyons, Karakol gorges, and nomadic stops with a guide.",
   },
   "song-kul": {
-    title: "Song-Kul, Heart of Nomadic Kyrgyzstan | Indie Kyrgyz Travel",
+    title: "Song-Kul Lake Guide: How to Get There and When to Go",
     description:
-      "Song-Kul is a high lake in central Kyrgyzstan, ringed by summer pastures where nomadic families stay with horses, yaks, yurts, and horse treks.",
+      "Song-Kul Lake at 3,016 m in Kyrgyzstan: how to get there from Bishkek and Kochkor, the best months to visit, yurt camps, and what to bring.",
   },
   "world-nomad-games": {
     title: "World Nomad Games: Dates, Host Cities and Sports",

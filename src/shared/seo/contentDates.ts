@@ -6,7 +6,7 @@
 export const PAGE_LAST_MODIFIED = {
   "/": "2026-11-12",
   "/tours": "2026-11-12",
-  "/destinations": "2026-11-28",
+  "/destinations": "2026-12-13",
   "/about": "2026-11-12",
   "/team": "2026-11-12",
   "/contacts": "2026-11-12",
@@ -22,10 +22,12 @@ export const PAGE_LAST_MODIFIED = {
  */
 export const TOUR_LAST_MODIFIED: Record<string, string> = {
   "kyrgyzstan-kazakhstan": "2026-12-13",
+  "song-kul": "2026-12-13",
 };
 
 export const DESTINATION_LAST_MODIFIED: Record<string, string> = {
   "world-nomad-games": "2026-12-13",
+  "song-kul": "2026-12-13",
 };
 
 export function tourLastModified(slug: string) {

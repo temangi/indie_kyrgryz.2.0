@@ -102,8 +102,9 @@ function DestinationTourList() {
 
   const { arr, title, lead, desc, geography, imgs, slug: tourSlug } = currentTour;
   const seoIntro = getDestinationSeoIntro(tourSlug);
-  const geographyTitle =
-    "geographyTitle" in currentTour ? currentTour.geographyTitle : "Geography";
+  const geographyTitle = currentTour.geographyTitle ?? "Geography";
+  const practical = currentTour.practical ?? [];
+  const practicalTitle = currentTour.practicalTitle ?? "";
 
   return (
     <>
@@ -145,6 +146,19 @@ function DestinationTourList() {
                   ))}
                 </div>
               </article>
+
+              {practical.length > 0 ? (
+                <article className={styles.destination__highlights}>
+                  <h2 className={styles.destination__subtitle}>
+                    {practicalTitle}
+                  </h2>
+                  <div className={styles.destination__highlightsList}>
+                    {practical.map((el, index) => (
+                      <BulletList key={index} {...el} />
+                    ))}
+                  </div>
+                </article>
+              ) : null}
             </div>
 
             <aside className={styles.destination__contentImg}>

@@ -10,7 +10,7 @@ const TOUR_SEO_INTROS: Record<string, string> = {
   "best-of-kyrgyzstan":
     "Best of Kyrgyzstan in eight days: private or fixed-date departures, Song-Kul horse riding, canyons, hot springs, and nomadic encounters.",
   "song-kul":
-    "A short Song-Kul trip from Bishkek: high pastures, nomadic yurt nights, and horseback riding. The route starts and ends in Bishkek.",
+    "Two days in the saddle from Kyzart to Song-Kul Lake, two nights in yurt camps, and a drive back to Bishkek over the Kalmak-Ashuu Pass.",
   "altyn-arashan":
     "A private trek from Karakol to Ala-Kul and the Altyn-Arashan hot springs. The route starts and ends in Karakol.",
   "unique-experience":
@@ -27,7 +27,7 @@ const DESTINATION_SEO_INTROS: Record<string, string> = {
   "issyk-kul":
     "Issyk-Kul is Kyrgyzstan’s largest lake, with south-shore canyons, Karakol, and nomadic stops along the shore.",
   "song-kul":
-    "Song-Kul is a high lake of summer pastures, horse treks, and mountain passes, reached on tours that start in Bishkek.",
+    "A practical guide to Song-Kul: the roads and passes from Kochkor and Naryn, when the yurt camps are open, where to stay, and what to pack.",
   "world-nomad-games":
     "The 6th World Nomad Games were held in Kyrgyzstan from 31 August to 6 September 2026. The 7th Games are planned for 2028 in Kazan, Russia.",
 };

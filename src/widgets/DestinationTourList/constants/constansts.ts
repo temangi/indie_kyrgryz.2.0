@@ -15,6 +15,29 @@ import sonKul2 from "@/public/images/son-kul/s2.webp";
 import sonKul3 from "@/public/images/son-kul/s3.webp";
 import sonKul4 from "@/public/images/son-kul/s4.webp";
 import sonKul5 from "@/public/images/son-kul/s5.webp";
+import type { StaticImageData } from "next/image";
+
+export type DestinationSection = {
+  title?: string;
+  desc?: string;
+  unTitle?: string;
+  arr: string[];
+  content?: string;
+};
+
+export type Destination = {
+  title: string;
+  lead?: string;
+  slug: string;
+  desc: string;
+  geographyTitle?: string;
+  geography: string;
+  arr: DestinationSection[];
+  /** Optional "how to get there / when to go" block under its own H2. */
+  practicalTitle?: string;
+  practical?: DestinationSection[];
+  imgs: StaticImageData[];
+};
 
 const kelSui = {
   title: "Kel-Suu",
@@ -187,7 +210,7 @@ seeking deeper, more meaningful adventures.`,
   imgs: [yssykKul1, yssykKul2, yssykKul3, yssykKul4, yssykKul5],
 };
 const songKul = {
-  title: "Song-Kul",
+  title: "Song-Kul Lake",
   lead: "The heart of nomadic Kyrgyzstan",
   slug: "song-kul",
   desc: `Song-Kul is the true heart of nomadic Kyrgyzstan. A vast high-altitude lake surrounded by
@@ -195,7 +218,48 @@ endless pastures, mountains, and silence, where the traditional nomadic way of l
 performance but a daily reality.
 This is one of the best places in Central Asia for horseback trekking, slow travel, and deep
 immersion into nature and culture.`,
-  geography: `Song-Kul lies at an elevation of about 3,016 meters in the Inner Tien Shan. It is enclosed by mountain ridges, including the Song-Kul Too and the Moldo Too. The lake is covered with ice for much of the winter, and it is the second-largest lake in Kyrgyzstan.`,
+  geography: `Song-Kul lies at 3,016 meters in the Inner Tien Shan, in the north of Naryn Region. It is the second-largest lake in Kyrgyzstan: about 270 square kilometers, 29 km long and up to 18 km wide, but only 13 meters deep at most. Mountain ridges, including the Song-Kul Too and the Moldo Too, enclose the basin. The lake freezes in winter, and the ice usually melts between late April and late May. Since 2011, Song-Kul has been a Ramsar wetland of international importance, and part of its shore is protected as the Karatal-Japyryk Nature Reserve.`,
+  practicalTitle: "Planning a trip to Song-Kul",
+  practical: [
+    {
+      title: `How to Get to Song-Kul`,
+      desc: `There is no public transport to the lake. Most travelers come through the village of Kochkor:`,
+      arr: [
+        `Bishkek to Kochkor: about 3–4 hours on a paved road`,
+        `Kochkor to Song-Kul: about 80 km of unpaved road over the Kalmak-Ashuu Pass (around 3,400 m), roughly 2.5–4 hours by 4x4`,
+        `From the Naryn side in the south: the road over the Moldo-Ashuu Pass, famous for its tight switchbacks`,
+        `On horseback: a two-day ride from Kyzart village through the Kilemche Valley`,
+      ],
+      content: `The passes need a 4x4 with high clearance, not a regular car. On our tours, a local driver or local horsemen take you all the way.`,
+    },
+    {
+      title: `When to Go`,
+      desc: `Song-Kul is a summer destination:`,
+      arr: [
+        `June to September: yurt camps are open and herders bring horses, sheep, and yaks to the pastures`,
+        `July and August: the warmest days, but nights at 3,000 m can still be close to freezing`,
+        `October to May: the camps close, snow can block the passes, and the lake is frozen for much of this time`,
+      ],
+      content: `Snow and cold rain are possible in any month, so plan for mountain weather even in midsummer.`,
+    },
+    {
+      title: `Where to Stay`,
+      unTitle: `There are no hotels at Song-Kul. Guests stay in yurt camps run by local herding families, with meals cooked in the camp.`,
+      desc: `What to bring:`,
+      arr: [
+        `warm layers and a down jacket for the evenings`,
+        `a rain jacket and sturdy shoes`,
+        `sun protection: the sun is strong at this altitude`,
+        `a headlamp`,
+        `cash: there are no ATMs or shops at the lake`,
+      ],
+    },
+    {
+      title: `How Long to Stay`,
+      unTitle: `One night is enough to see the lake at sunset and sunrise. Two nights or more leave time to ride along the shore and spend a slow day with a nomadic family. Song-Kul is also part of most of our multi-day tours, listed below.`,
+      arr: [],
+    },
+  ],
   arr: [
     {
       title: `Endless Pastures and Nomadic Life`,
@@ -321,4 +385,9 @@ centuries.`,
   imgs: [nomadMain, sonKul2, sonKul3],
 };
 
-export const destinationTourInfo = [nomadGames, issykKul, songKul, kelSui];
+export const destinationTourInfo: Destination[] = [
+  nomadGames,
+  issykKul,
+  songKul,
+  kelSui,
+];

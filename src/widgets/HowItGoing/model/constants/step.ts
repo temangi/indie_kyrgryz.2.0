@@ -649,7 +649,7 @@ const bestOfKyrgryzstankSLider = [
 const songKulSLider = [
   {
     item: sonkul,
-    title: "Song-Kul Lake — the Heart of Kyrgyzstan",
+    title: "Song-Kul Horse Trek",
     arr: songTourImgs,
   },
 ];
@@ -785,13 +785,13 @@ Throughout the tour, guests experience a powerful balance of adventure and comfo
     price: "from 470$",
     duration: "3 days",
     slider: songKulSLider,
-    chapter: "Song-Kul Lake — the Heart of Kyrgyzstan",
+    chapter: "Song-Kul Horse Trek",
     desc: "Bishkek, Kyzart, Kilemche, Song-Kul, Bishkek",
-    title: `Song-Kul Lake is a high-altitude alpine lake located in the very center of Kyrgyzstan, which is why it is often called the heart of the country. The lake lies at an elevation of about 3,016 meters above sea level, surrounded by vast plateaus and mountain ridges that create a sense of openness, silence, and untouched wilderness.
+    title: `This 3-day tour reaches Song-Kul the traditional way: on horseback. From the village of Kyzart, local horsemen lead you through the Kilemche Valley, where you spend the first night in a yurt camp. On the second day, the ride climbs across alpine meadows and past shepherd camps to the shore of Song-Kul Lake at 3,016 meters, with a second night in a yurt camp by the water.
 
-Geographically, Song-Kul is part of the Inner Tien Shan mountain system. It is enclosed by several ridges, including the Song-Kul Too and the Moldo Too ranges, which protect the basin and shape its unique highland climate. Due to its elevation, the lake remains cold throughout the year and is covered with ice for much of the winter, while summers are short but vibrant, turning the surrounding pastures into rich green jailoo (summer grazing lands).
+On the third morning, you watch the light on the lake before driving back to Bishkek over the Kalmak-Ashuu Pass.
 
-Song-Kul is the second-largest natural lake in Kyrgyzstan, after Issyk-Kul, and plays an important ecological and cultural role. The wide pastures around the lake have for centuries served as summer grazing grounds for nomadic herders. During the warm months, local families move here with their livestock — horses, sheep, and yaks — setting up yurts and continuing a way of life that has changed little over generations.`,
+Each riding day covers about 15–20 km at a relaxed pace. Before the start, the horsemen match every rider with a horse and give instructions, so the trek suits travelers with little riding experience as well as confident riders.`,
   },
   {
     arr: altynArashan,
