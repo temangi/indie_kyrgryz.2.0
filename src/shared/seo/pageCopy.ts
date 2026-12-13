@@ -53,7 +53,7 @@ export const TOUR_META: Record<string, PageMeta> = {
       "10-day private mountain tour in Kyrgyzstan from $1,290: Altyn-Arashan hot springs, Song-Kul yurts, and the remote Kel-Suu lake with local guides.",
   },
   "kyrgyzstan-kazakhstan": {
-    title: "Kyrgyzstan and Kazakhstan Tour | Indie Kyrgyz Travel",
+    title: "10-Day Kazakhstan & Kyrgyzstan Tour | Indie Kyrgyz Travel",
     description:
       "10-day Kazakhstan and Kyrgyzstan tour from $1,390: Charyn Canyon, Kolsai, Issyk-Kul, Song-Kul, and Kel-Suu with local guides, starting in Almaty.",
   },

@@ -67,11 +67,17 @@ export function buildTourSeoGraph(tour: TourForSeo): Record<string, unknown>[] {
   };
 
   if (price !== undefined) {
+    // Product makes the price eligible for a Google price snippet.
+    // TouristTrip alone has no rich result. Product needs `offers`, so only add it here.
+    trip["@type"] = ["TouristTrip", "Product"];
+    trip.brand = { "@id": ORG_ID };
     trip.offers = {
       "@type": "Offer",
       url: pageUrl,
+      price,
       priceCurrency: "USD",
       availability: "https://schema.org/InStock",
+      seller: { "@id": ORG_ID },
       priceSpecification: {
         "@type": "PriceSpecification",
         minPrice: price,

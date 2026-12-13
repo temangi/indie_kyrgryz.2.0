@@ -1,4 +1,4 @@
-import DetailPage from "@/src/pages/tourDetail/page";
+import DetailPage from "@/src/views/tourDetail/page";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { stepsTours } from "@/src/widgets/HowItGoing/model/constants/step";

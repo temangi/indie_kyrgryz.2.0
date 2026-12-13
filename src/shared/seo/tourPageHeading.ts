@@ -2,7 +2,7 @@ const TOUR_HEADINGS: Record<string, { name: string; country: string }> = {
   "kyrgyz-week": { name: "Kyrgyz Week", country: "Kyrgyzstan" },
   "mountain-adventure": { name: "Mountain Adventure", country: "Kyrgyzstan" },
   "kyrgyzstan-kazakhstan": {
-    name: "Kyrgyzstan and Kazakhstan",
+    name: "Charyn, Kolsai and Song-Kul",
     country: "Kazakhstan and Kyrgyzstan",
   },
   "best-of-kyrgyzstan": { name: "Best of Kyrgyzstan", country: "Kyrgyzstan" },

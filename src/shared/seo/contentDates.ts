@@ -15,6 +15,27 @@ export const PAGE_LAST_MODIFIED = {
   destination: "2026-11-12",
 } as const;
 
+/**
+ * Per-slug dates. A slug missing here falls back to `PAGE_LAST_MODIFIED.tour`
+ * or `.destination`. Add a slug when only that page changes, so the other
+ * pages keep their real date.
+ */
+export const TOUR_LAST_MODIFIED: Record<string, string> = {
+  "kyrgyzstan-kazakhstan": "2026-12-13",
+};
+
+export const DESTINATION_LAST_MODIFIED: Record<string, string> = {};
+
+export function tourLastModified(slug: string) {
+  return lastModifiedDate(TOUR_LAST_MODIFIED[slug] ?? PAGE_LAST_MODIFIED.tour);
+}
+
+export function destinationLastModified(slug: string) {
+  return lastModifiedDate(
+    DESTINATION_LAST_MODIFIED[slug] ?? PAGE_LAST_MODIFIED.destination,
+  );
+}
+
 export function lastModifiedDate(isoDate: string) {
   return new Date(`${isoDate}T00:00:00.000Z`);
 }

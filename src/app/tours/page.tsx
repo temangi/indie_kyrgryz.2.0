@@ -1,4 +1,4 @@
-import ToursPage from "@/src/pages/tours/page";
+import ToursPage from "@/src/views/tours/page";
 import { SeoJsonLd } from "@/src/shared/seo/SeoJsonLd";
 import { buildPageMetadata } from "@/src/shared/seo/pageMeta";
 import { TOURS_DESCRIPTION, TOURS_TITLE } from "@/src/shared/seo/pageCopy";

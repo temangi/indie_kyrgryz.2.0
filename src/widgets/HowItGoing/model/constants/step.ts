@@ -624,7 +624,7 @@ const kyrgyzWeekSLider = [
 const kgAndKzKSLider = [
   {
     item: kzKg,
-    title: "Kyrgyzstan & Kazakhstan trip",
+    title: "Kazakhstan & Kyrgyzstan tour",
     arr: kgTourImgs,
   },
 ];
@@ -733,7 +733,7 @@ A major highlight of the tour is Song-Kul Lake, located high in the Tien Shan Mo
     price: "from 1390$",
     duration: "10 days",
     slider: kgAndKzKSLider,
-    chapter: "Kyrgyzstan & Kazakhstan trip",
+    chapter: "Kazakhstan & Kyrgyzstan tour",
     desc: "Almaty, Karakol, Song-Kul, Kok-Kiya, Kel-Suu, Kochkor, Bishkek",
     title: `Tour Highlights & Introduction
 This journey is designed for travelers who want to experience Central Asia in depth, moving far beyond classic routes and tourist centers. In just ten days, the tour connects two countries — Kazakhstan and Kyrgyzstan — revealing dramatic landscapes, remote mountain regions, and authentic nomadic culture, all within one continuous and well-balanced route.

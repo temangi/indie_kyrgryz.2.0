@@ -1,4 +1,4 @@
-import DestinationPage from "@/src/pages/destination/page";
+import DestinationPage from "@/src/views/destination/page";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { destinationTourInfo } from "@/src/widgets/DestinationTourList/constants/constansts";

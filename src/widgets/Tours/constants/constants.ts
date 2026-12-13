@@ -53,7 +53,7 @@ export const tours: ITour[] = [
   },
   {
     id: 3,
-    title: "Kyrgyzstan & Kazakhstan",
+    title: "Kazakhstan & Kyrgyzstan",
     day: "10 days",
     price: "$1390",
     tag: "Popular",

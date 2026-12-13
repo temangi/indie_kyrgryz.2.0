@@ -5,13 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: [
-        "/api/",
-        "/home/page",
-        "/tours/page",
-        "/destination/page",
-        "/tourDetail/page",
-      ],
+      disallow: ["/api/"],
     },
     sitemap: "https://indiekyrgyz.com/sitemap.xml",
   };

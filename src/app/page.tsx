@@ -1,4 +1,4 @@
-import HomePage from "../pages/home/page";
+import HomePage from "../views/home/page";
 import { faqDataHome } from "@/src/features/faq/model/constant";
 import { SeoJsonLd } from "@/src/shared/seo/SeoJsonLd";
 import { buildPageMetadata } from "@/src/shared/seo/pageMeta";

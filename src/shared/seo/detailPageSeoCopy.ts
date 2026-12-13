@@ -6,7 +6,7 @@ const TOUR_SEO_INTROS: Record<string, string> = {
   "mountain-adventure":
     "A 10-day private-style Mountain Adventure in Kyrgyzstan: trekking, Kel-Suu, and nomadic stays in the Tien Shan.",
   "kyrgyzstan-kazakhstan":
-    "One private road trip through two countries: Kazakhstan’s Charyn and Kolsai, then Kyrgyzstan’s Issyk-Kul, Song-Kul, and Kel-Suu.",
+    "A 10-day private tour of Kazakhstan and Kyrgyzstan from Almaty: Charyn Canyon and the Kaindy and Kolsai lakes, then Issyk-Kul, Song-Kul, and Kel-Suu, returning to Almaty via Bishkek.",
   "best-of-kyrgyzstan":
     "Best of Kyrgyzstan in eight days: private or fixed-date departures, Song-Kul horse riding, canyons, hot springs, and nomadic encounters.",
   "song-kul":

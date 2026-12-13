@@ -12,7 +12,7 @@ import { stepsTours } from "../model/constants/step";
 import { GROUP_TOUR_2026_SLUG, tours } from "../../Tours/constants/constants";
 import { ArrowRight } from "@phosphor-icons/react/ArrowRight";
 import { BackButton } from "@/src/shared/ui/btnBack/btnBack";
-import { Props } from "@/src/pages/tourDetail/page";
+import { Props } from "@/src/views/tourDetail/page";
 import BookTour from "@/src/shared/ui/BookTour/BookTour";
 import { getTourSeoIntro } from "@/src/shared/seo/detailPageSeoCopy";
 import { MiniSeoIntro } from "@/src/shared/ui/MiniSeoIntro/MiniSeoIntro";
