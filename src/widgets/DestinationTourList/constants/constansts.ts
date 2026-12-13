@@ -40,7 +40,7 @@ export type Destination = {
 };
 
 const kelSui = {
-  title: "Kel-Suu",
+  title: "Kel-Suu Lake",
   lead: "A remote mountain lake in Kyrgyzstan",
   slug: "kel-suu",
   desc: `Kel-Suu, also known as Kol-Tetiri, is one of the most isolated and visually striking
@@ -55,6 +55,45 @@ water sources. Its water level can change significantly depending on the season 
 precipitation, sometimes revealing or hiding parts of the lake.
 Due to its remote location, Kel-Suu is accessible only during the warmer months, typically
 from June to September, and requires special border permits.`,
+  practicalTitle: "Planning a trip to Kel-Suu",
+  practical: [
+    {
+      title: `Border Permit`,
+      unTitle: `Kel-Suu lies in the border zone with China, and there is a checkpoint on the way in. Every visitor needs a border-zone permit and must carry the passport it was issued for.`,
+      desc: `What to know:`,
+      arr: [
+        `permits are arranged through a licensed tour operator or CBT Naryn`,
+        `apply at least one to two weeks before the trip, with a copy of your passport`,
+        `without a permit, the checkpoint will turn you back`,
+      ],
+      content: `On our tours that visit Kel-Suu, we arrange the permit with you before the trip.`,
+    },
+    {
+      title: `How to Get to Kel-Suu`,
+      desc: `Kel-Suu is reached from the town of Naryn:`,
+      arr: [
+        `Naryn to the Kok-Kiya Valley in the At-Bashy area: several hours by 4x4 on unpaved tracks`,
+        `Kok-Kiya Valley to the lake: about 2–4 hours each way on foot or on horseback`,
+        `there is no public transport and no road to the shore`,
+      ],
+      content: `Most travelers spend a night in the Kok-Kiya Valley before and after the walk to the lake.`,
+    },
+    {
+      title: `When to Go and the Water Level`,
+      desc: `The season is short:`,
+      arr: [
+        `June to September, with July and August the most reliable months`,
+        `the lake drains through underground channels, and its level can drop sharply, sometimes within days`,
+        `boat trips are possible only when the water is high, so treat them as a chance, not a promise`,
+      ],
+      content: `Even when the water is low, the cliffs and the canyon make the walk worthwhile.`,
+    },
+    {
+      title: `What to Expect`,
+      unTitle: `At about 3,500 meters, nights are cold even in summer, and there are no shops, cafés, or phone signal near the lake. Bring warm layers, a rain jacket, sturdy hiking shoes, sun protection, and snacks for the day.`,
+      arr: [],
+    },
+  ],
   arr: [
     {
       title: `The Lake and Cliffs`,
@@ -107,7 +146,7 @@ bring their livestock to nearby pastures.`,
 into a tourist attraction.`,
     },
     {
-      title: `Why Visit Kel-Suu ?`,
+      title: `Why Visit Kel-Suu?`,
       desc: `A journey to Kel-Suu allows you to:`,
       arr: [
         `visit one of the most remote locations in Kyrgyzstan`,
@@ -122,7 +161,7 @@ connection with untouched nature.`,
   imgs: [kelSuu1, kelSuu2, kelSuu3, kelSuu4, kelSuu5, kelSuu6],
 };
 const issykKul = {
-  title: "Issyk-Kul",
+  title: "Issyk-Kul Lake",
   lead: "One of the best travel destinations in Central Asia",
   slug: "issyk-kul",
   desc: `Issyk-Kul is a place where mountains reflect in crystal-clear water, canyons stretch beyond
@@ -130,16 +169,44 @@ the horizon, and nomadic culture is still alive. This region offers a rare combi
 untouched nature, outdoor adventures, and deep cultural heritage.
 Whether you are looking for scenic landscapes, trekking routes, or authentic local
 experiences, Issyk-Kul delivers all of it in one journey.`,
-  geography: `Issyk-Kul is the largest lake in Kyrgyzstan and the second-largest alpine lake in the world. It
-is located at an altitude of approximately 1,600 meters above sea level and is surrounded by
-the majestic Tien Shan mountains.
-Despite its high elevation, the lake never freezes, which is why its name translates as “Warm
-Lake.
-”
-Issyk-Kul stretches for about 180 km in length and up to 60 km in width.
-The northern shore is known for resorts and infrastructure, while the southern shore remains
-wild, scenic, and rich in natural attractions. The region enjoys a mild mountain climate,
-making it suitable for travel from spring to late autumn.`,
+  geography: `Issyk-Kul lies at 1,607 meters between two ranges of the Tien Shan: the Kungey Ala-Too along the north shore and the Teskey Ala-Too along the south shore. It is the largest lake in Kyrgyzstan and the second-largest mountain lake in the world after Lake Titicaca: about 6,236 square kilometers, roughly 180 km long and up to 60 km wide, and as deep as 668 meters. The water is slightly salty, so the lake rarely freezes, even in hard winters. The lake and its region form the Issyk-Kul Biosphere Reserve, part of the UNESCO network since 2000.`,
+  practicalTitle: "Planning a trip to Issyk-Kul",
+  practical: [
+    {
+      title: `How to Get to Issyk-Kul`,
+      desc: `The lake is a day’s drive from Bishkek on paved roads:`,
+      arr: [
+        `Bishkek to Cholpon-Ata on the north shore: about 3–4 hours`,
+        `Bishkek to Karakol at the eastern end: about 6–7 hours`,
+        `the south-shore road is slower than the northern highway, but it passes the canyons and gorges`,
+        `in summer, seasonal flights also land at Issyk-Kul International Airport in Tamchy`,
+      ],
+    },
+    {
+      title: `North Shore or South Shore?`,
+      desc: `The two shores feel very different:`,
+      arr: [
+        `North shore (Cholpon-Ata, Bosteri, Tamchy): sandy beaches, resorts, and sanatoriums, busy in July and August`,
+        `South shore (Bokonbaevo, Tamga, Barskoon): quiet villages, homestays, Skazka Canyon, and the Jeti-Oguz and Barskoon gorges`,
+        `Karakol: the base for treks to Altyn-Arashan and Ala-Kul`,
+      ],
+      content: `Our routes follow the south shore, where the canyons, gorges, and eagle hunters are.`,
+    },
+    {
+      title: `When to Go`,
+      desc: `Issyk-Kul works for most of the year, depending on what you want:`,
+      arr: [
+        `June to September: the swimming season, with the busiest weeks in July and August`,
+        `May, September, and early October: quieter shores and good hiking weather in the gorges`,
+        `winter: the lake rarely freezes, but the high trails and passes are under snow`,
+      ],
+    },
+    {
+      title: `How Long to Stay`,
+      unTitle: `Two or three days are enough for the south-shore canyons and Karakol. Add a hot-spring night at Altyn-Arashan, or a multi-day trek to Ala-Kul, if you want to go higher into the mountains. The tours below combine Issyk-Kul with Song-Kul and the rest of the country.`,
+      arr: [],
+    },
+  ],
   arr: [
     {
       title: `Canyons`,

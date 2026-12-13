@@ -91,14 +91,14 @@ export const TOUR_META: Record<string, PageMeta> = {
 
 export const DESTINATION_META: Record<string, PageMeta> = {
   "kel-suu": {
-    title: "Remote Kel-Suu Lake in Kyrgyzstan | Indie Kyrgyz Travel",
+    title: "Kel-Suu Lake Guide: Border Permit, Route, Best Time",
     description:
-      "Kel-Suu, also called Kol-Tetiri, is a remote lake near the Chinese border at about 3,500 m. Cliffs rise from the water, and the level changes by season.",
+      "Kel-Suu (Kol-Tetiri), a lake at about 3,500 m near the Chinese border: the border permit, the route from Naryn via Kok-Kiya, the season, and water levels.",
   },
   "issyk-kul": {
-    title: "Issyk-Kul Lake Tours in Kyrgyzstan | Indie Kyrgyz Travel",
+    title: "Issyk-Kul Lake Guide: Which Shore, When to Go, Karakol",
     description:
-      "Issyk-Kul is Kyrgyzstan’s great mountain lake, where ridges reflect in the water: south-shore canyons, Karakol gorges, and nomadic stops with a guide.",
+      "Issyk-Kul, Kyrgyzstan’s largest lake at 1,607 m: getting there from Bishkek, north vs south shore, the swimming season, and treks from Karakol.",
   },
   "song-kul": {
     title: "Song-Kul Lake Guide: How to Get There and When to Go",

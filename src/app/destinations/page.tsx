@@ -19,7 +19,7 @@ const PLACE_SUMMARIES = [
     slug: "issyk-kul",
     heading: "Issyk-Kul: the great mountain lake",
     text: "Issyk-Kul is the largest lake in Kyrgyzstan, at 1,607 meters, framed by the snowy ridges of the Tien Shan. Its south shore leads to the red rocks of Skazka Canyon, the Jeti-Oguz and Barskoon gorges, and Karakol, the starting point for treks to Altyn-Arashan and Ala-Kul.",
-    link: "Explore Issyk-Kul",
+    link: "Read the Issyk-Kul travel guide",
   },
   {
     slug: "song-kul",
@@ -31,7 +31,7 @@ const PLACE_SUMMARIES = [
     slug: "kel-suu",
     heading: "Kel-Suu: a remote lake near the Chinese border",
     text: "Kel-Suu, also called Kol-Tetiri, lies at about 3,500 meters between steep cliffs in the At-Bashy area. It can be visited only in the warmer months and needs a border permit, so it is best reached on a guided tour.",
-    link: "Explore Kel-Suu",
+    link: "Read the Kel-Suu travel guide",
   },
   {
     slug: "world-nomad-games",

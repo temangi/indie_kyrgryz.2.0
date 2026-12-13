@@ -23,9 +23,9 @@ const TOUR_SEO_INTROS: Record<string, string> = {
 
 const DESTINATION_SEO_INTROS: Record<string, string> = {
   "kel-suu":
-    "Kel-Suu, also called Kol-Tetiri, is a remote alpine lake in Kyrgyzstan. Visits need a border permit and run in the warmer months.",
+    "A practical guide to Kel-Suu: the border permit, the drive from Naryn to the Kok-Kiya Valley, the walk to the lake, and why the water level changes.",
   "issyk-kul":
-    "Issyk-Kul is Kyrgyzstan’s largest lake, with south-shore canyons, Karakol, and nomadic stops along the shore.",
+    "A practical guide to Issyk-Kul: how to get there from Bishkek, which shore to choose, when to swim or hike, and how long to stay.",
   "song-kul":
     "A practical guide to Song-Kul: the roads and passes from Kochkor and Naryn, when the yurt camps are open, where to stay, and what to pack.",
   "world-nomad-games":

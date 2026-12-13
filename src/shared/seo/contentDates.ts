@@ -28,6 +28,8 @@ export const TOUR_LAST_MODIFIED: Record<string, string> = {
 export const DESTINATION_LAST_MODIFIED: Record<string, string> = {
   "world-nomad-games": "2026-12-13",
   "song-kul": "2026-12-13",
+  "issyk-kul": "2026-12-13",
+  "kel-suu": "2026-12-13",
 };
 
 export function tourLastModified(slug: string) {
