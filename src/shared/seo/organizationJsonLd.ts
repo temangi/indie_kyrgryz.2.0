@@ -5,7 +5,7 @@ export const TRIPADVISOR_URL =
 
 /**
  * TravelAgency uses only contacts published on the site.
- * TODO: add postalAddress (street, locality, postal code) when the real office address is published.
+ * TODO: add streetAddress and postalCode when the real office address is published.
  * The YouTube link is the video in the site navigation, not a separate channel URL.
  */
 export const TRAVEL_AGENCY_LD = {
@@ -19,6 +19,13 @@ export const TRAVEL_AGENCY_LD = {
     "Indie Kyrgyz Travel plans private and small-group tours in Kyrgyzstan, including trekking, horse trips, and nomadic stays.",
   telephone: "+996555203101",
   email: "indiekyrgyztravel@gmail.com",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Bishkek",
+    addressCountry: "KG",
+  },
+  // Lowest and highest "from" prices of the multi-day tours. Update when tour prices change.
+  priceRange: "$470–$1,390",
   areaServed: [
     { "@type": "Country", name: "Kyrgyzstan" },
     { "@type": "Country", name: "Kazakhstan" },

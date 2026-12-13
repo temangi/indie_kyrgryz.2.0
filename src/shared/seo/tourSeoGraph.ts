@@ -70,7 +70,8 @@ export function buildTourSeoGraph(tour: TourForSeo): Record<string, unknown>[] {
     // Product makes the price eligible for a Google price snippet.
     // TouristTrip alone has no rich result. Product needs `offers`, so only add it here.
     trip["@type"] = ["TouristTrip", "Product"];
-    trip.brand = { "@id": ORG_ID };
+    // Google accepts Brand or Organization here, not TravelAgency.
+    trip.brand = { "@type": "Brand", name: TRAVEL_AGENCY_LD.name };
     trip.offers = {
       "@type": "Offer",
       url: pageUrl,
