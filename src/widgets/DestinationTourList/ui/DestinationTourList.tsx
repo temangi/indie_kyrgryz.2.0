@@ -41,8 +41,12 @@ const DESTINATION_PHOTO_ALTS: Record<string, string[]> = {
     "Layered red canyon walls in warm light, with ridges beyond",
   ],
   "song-kul": SONG_KUL_PHOTO_ALTS,
-  // TODO: this page currently reuses Song-Kul photos. Swap in real Nomad Games pictures.
-  "world-nomad-games": SONG_KUL_PHOTO_ALTS,
+  // Only the first photo is from the Games. The other two are Song-Kul yurt camps.
+  "world-nomad-games": [
+    "Kyrgyz riders in red uniforms gallop across a dusty field, one carrying the Kyrgyzstan flag",
+    SONG_KUL_PHOTO_ALTS[1],
+    SONG_KUL_PHOTO_ALTS[2],
+  ],
 };
 
 const TOURS_VISITING_PLACE: Record<string, readonly string[]> = {
@@ -61,6 +65,17 @@ const TOURS_VISITING_PLACE: Record<string, readonly string[]> = {
     "kyrgyzstan-kazakhstan",
     "altyn-arashan",
   ],
+  // The Games are not on a fixed route. These tours include an eagle hunting show.
+  "world-nomad-games": [
+    "kyrgyz-week",
+    "best-of-kyrgyzstan",
+    "mountain-adventure",
+    "kyrgyzstan-kazakhstan",
+  ],
+};
+
+const RELATED_TOURS_HEADING: Record<string, string> = {
+  "world-nomad-games": "Tours with nomadic traditions",
 };
 
 function toursVisitingPlace(slug: string) {
@@ -87,6 +102,8 @@ function DestinationTourList() {
 
   const { arr, title, lead, desc, geography, imgs, slug: tourSlug } = currentTour;
   const seoIntro = getDestinationSeoIntro(tourSlug);
+  const geographyTitle =
+    "geographyTitle" in currentTour ? currentTour.geographyTitle : "Geography";
 
   return (
     <>
@@ -114,7 +131,7 @@ function DestinationTourList() {
               </header>
 
               <div className={styles.destination__section}>
-                <h2 className={styles.destination__subtitle}>Geography</h2>
+                <h2 className={styles.destination__subtitle}>{geographyTitle}</h2>
                 <p className={styles.destination__text}>{geography}</p>
               </div>
 
@@ -155,30 +172,15 @@ function DestinationTourList() {
         <div className="container">
           <div className={styles.relatedTours__head}>
             <h2 id="tours-visiting-place" className={styles.relatedTours__title}>
-              Tours that visit this place
+              {RELATED_TOURS_HEADING[tourSlug] ?? "Tours that visit this place"}
             </h2>
-            {tourSlug === "world-nomad-games" ? (
-              <Link
-                className={styles.relatedTours__link}
-                href="/tours"
-              >
-                <span>Watch all tours</span>
-                <ArrowRight
-                  className={styles.relatedTours__arrow}
-                  size={20}
-                  aria-hidden="true"
-                />
-              </Link>
-            ) : null}
           </div>
         </div>
-        {tourSlug !== "world-nomad-games" ? (
-          <div className={styles.relatedTours__list}>
-            {toursVisitingPlace(tourSlug).map((tour) => (
-              <ToursCard key={tour.id} {...tour} />
-            ))}
-          </div>
-        ) : null}
+        <div className={styles.relatedTours__list}>
+          {toursVisitingPlace(tourSlug).map((tour) => (
+            <ToursCard key={tour.id} {...tour} />
+          ))}
+        </div>
       </section>
 
       <section className={styles.related}>

@@ -29,7 +29,7 @@ const DESTINATION_SEO_INTROS: Record<string, string> = {
   "song-kul":
     "Song-Kul is a high lake of summer pastures, horse treks, and mountain passes, reached on tours that start in Bishkek.",
   "world-nomad-games":
-    "The World Nomad Games bring together kok-boru, archery, wrestling, and falconry, with yurts, music, and crafts around the competitions.",
+    "The 6th World Nomad Games were held in Kyrgyzstan from 31 August to 6 September 2026. The 7th Games are planned for 2028 in Kazan, Russia.",
 };
 
 export function getTourSeoIntro(slug: string): string | undefined {

@@ -108,6 +108,9 @@ const TeamPage = () => {
                     width: "100%",
                     height: "100%",
                     objectFit: "cover",
+                    ...(member.imagePosition
+                      ? { objectPosition: member.imagePosition }
+                      : {}),
                   }}
                 />
               </div>

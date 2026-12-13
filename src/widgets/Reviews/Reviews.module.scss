@@ -16,6 +16,19 @@
   font-weight: 600;
 }
 
+.allReviews {
+  display: inline-block;
+  margin-top: 8px;
+  color: #315a51;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: #4f7b6b;
+  }
+}
+
 .main {
   display: flex;
   gap: 16px;

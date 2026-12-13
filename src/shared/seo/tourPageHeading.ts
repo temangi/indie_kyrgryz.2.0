@@ -29,6 +29,8 @@ export function tourPageH1(
   duration: string,
   fallback: string,
 ): string {
+  // A set of one-day trips, not a single "1-Day" tour.
+  if (slug === "day-trips") return "Day Trips from Bishkek, Kyrgyzstan";
   const spec = TOUR_HEADINGS[slug];
   const days = dayCountLabel(duration);
   if (!spec || !days) return fallback;

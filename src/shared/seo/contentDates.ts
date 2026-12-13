@@ -24,7 +24,9 @@ export const TOUR_LAST_MODIFIED: Record<string, string> = {
   "kyrgyzstan-kazakhstan": "2026-12-13",
 };
 
-export const DESTINATION_LAST_MODIFIED: Record<string, string> = {};
+export const DESTINATION_LAST_MODIFIED: Record<string, string> = {
+  "world-nomad-games": "2026-12-13",
+};
 
 export function tourLastModified(slug: string) {
   return lastModifiedDate(TOUR_LAST_MODIFIED[slug] ?? PAGE_LAST_MODIFIED.tour);

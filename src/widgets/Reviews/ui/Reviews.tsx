@@ -1,5 +1,6 @@
 import { Star } from "@phosphor-icons/react/dist/ssr/Star";
 import styles from "../Reviews.module.scss";
+import { TRIPADVISOR_URL } from "@/src/shared/seo/organizationJsonLd";
 
 const REVIEWS = [
   {
@@ -54,6 +55,14 @@ const Reviews = () => {
           <h2 id="reviews-title" className={styles.title}>
             Reviews
           </h2>
+          <a
+            className={styles.allReviews}
+            href={TRIPADVISOR_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read all reviews on Tripadvisor
+          </a>
         </header>
       </div>
       <div className={styles.main}>

@@ -9,6 +9,7 @@ import yssykKul2 from "@/public/images/issyk-kul/i2.webp";
 import yssykKul3 from "@/public/images/issyk-kul/i3.webp";
 import yssykKul4 from "@/public/images/issyk-kul/i4.webp";
 import yssykKul5 from "@/public/images/issyk-kul/i5.webp";
+import nomadMain from "@/public/images/nomadMain.webp";
 import sonKul1 from "@/public/images/son-kul/s1.webp";
 import sonKul2 from "@/public/images/son-kul/s2.webp";
 import sonKul3 from "@/public/images/son-kul/s3.webp";
@@ -256,29 +257,34 @@ region.`,
 };
 const nomadGames = {
   title: "World Nomad Games",
-  lead: "The living heart of nomadic culture",
+  lead: "Kok-boru, golden eagles, and yurt camps: the great festival of the nomadic world",
   slug: "world-nomad-games",
-  desc: `Some events cannot be fully understood through photos or videos.
-The World Nomad Games are exactly that kind of experience. They are not just
-competitions, but a rare opportunity to step into the living world of ancient nomadic
-civilizations and feel their strength, rhythm, and philosophy.
-The Games bring together dozens of countries and cultures whose histories were shaped by
-steppes, mountains, and caravan routes. Here, traditions are not performed — they are
-lived.`,
-  geography: `The first World Nomad Games were held in 2014 on the shores of Lake Issyk-Kul in
-Kyrgyzstan. The idea was simple yet powerful: to preserve nomadic culture not in museums,
-but through movement, competition, and real action.
-Today, the Games are an international cultural event hosted by different countries and
-supported by the global cultural community, including UNESCO.`,
+  desc: `The World Nomad Games are an international festival of nomadic sports and culture,
+held every two years since 2014. Riders play kok-boru, wrestlers meet on horseback in
+er enish, and hunters show their golden eagles and taigan hounds in salburun. Around the
+competitions, yurt camps, music, crafts, and food turn the Games into a living picture of
+nomadic life in Central Asia.`,
+  geographyTitle: "Host cities and dates",
+  geography: `The first three World Nomad Games were held in Cholpon-Ata, on the shore of Lake
+Issyk-Kul in Kyrgyzstan, in 2014, 2016, and 2018. After a delay caused by the COVID-19
+pandemic, the 4th Games took place in Iznik, Turkey, in 2022, and the 5th in Astana,
+Kazakhstan, in 2024. The 6th Games returned to Kyrgyzstan from 31 August to 6 September
+2026, with venues in Bishkek, Cholpon-Ata, Kyrchyn Gorge, and Karakol. The 7th Games are
+planned for 2028 in Kazan, Russia.
+In 2021, UNESCO recognised the World Nomad Games as a good practice for safeguarding
+intangible cultural heritage.`,
   arr: [
     {
-      desc: `The Games offer a rare chance to witness sports that have been shaped over centuries:`,
+      title: `Main Sports of the Games`,
+      desc: `The Games keep alive sports that nomadic peoples have played for centuries:`,
       arr: [
-        `spectacular equestrian competitions, including the legendary Kok-Boru`,
-        `traditional wrestling styles from Central Asia and beyond`,
-        `traditional archery`,
-        `falconry and hunting traditions`,
-        `ancient nomadic intellectual games`,
+        `Kok-boru: two teams of riders fight for a goat carcass and throw it into the opponent’s goal`,
+        `Er enish: wrestling on horseback`,
+        `Salburun: hunting with golden eagles, falcons, and taigan hounds, and mounted archery`,
+        `At chabysh: long-distance horse racing`,
+        `Kourach and alysh: traditional belt wrestling`,
+        `Ordo: a team game of throwing sheep bones`,
+        `Toguz korgool and mangala: board games of strategy`,
       ],
       content: `Each discipline reflects the history, character, and spirit of its people.`,
     },
@@ -295,26 +301,24 @@ supported by the global cultural community, including UNESCO.`,
       content: `It is a space where past and present come together in one powerful experience.`,
     },
     {
-      title: `Why Travelers Should Experience It ?`,
-      desc: `The World Nomad Games offer:`,
+      title: `Nomadic Traditions Between the Games`,
+      desc: `The Games come only every two years, but nomadic culture is part of everyday life in Kyrgyzstan. On our tours you can:`,
       arr: [
-        `a unique cultural experience beyond standard tourist routes`,
-        `a deeper understanding of Central Asia and its people`,
-        `a journey not only through places, but through meanings`,
+        `watch a golden eagle hunting demonstration in Bokonbaevo, on the south shore of Issyk-Kul`,
+        `sleep in yurt camps at Song-Kul, where herders bring their horses, sheep, and yaks for the summer`,
+        `ride horses across high pastures with local guides`,
       ],
-      content: `Here, you are not just a spectator — you become part of a living tradition.`,
+      content: `Planning a trip for a future World Nomad Games? Tell us your dates, and we will build a private route around them.`,
     },
     {
       title: `A Symbol of Freedom`,
       unTitle: `The symbol of the World Nomad Games is the snow leopard, representing strength,
 independence, and harmony with nature — values that have defined nomadic life for
-centuries.
-If you want to experience real culture, not staged performances, the World Nomad Games
-deserve a place on your travel itinerary.`,
+centuries.`,
       arr: [],
     },
   ],
-  imgs: [sonKul1, sonKul2, sonKul3, sonKul4, sonKul5],
+  imgs: [nomadMain, sonKul2, sonKul3],
 };
 
 export const destinationTourInfo = [nomadGames, issykKul, songKul, kelSui];

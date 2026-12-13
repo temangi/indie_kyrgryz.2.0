@@ -106,8 +106,8 @@ export const DESTINATION_META: Record<string, PageMeta> = {
       "Song-Kul is a high lake in central Kyrgyzstan, ringed by summer pastures where nomadic families stay with horses, yaks, yurts, and horse treks.",
   },
   "world-nomad-games": {
-    title: "World Nomad Games in Kyrgyzstan | Indie Kyrgyz Travel",
+    title: "World Nomad Games: Dates, Host Cities and Sports",
     description:
-      "The World Nomad Games, first held at Issyk-Kul in 2014, bring together kok-boru, wrestling, archery, falconry, yurts, music, crafts, and food.",
+      "World Nomad Games guide: 2026 Games in Kyrgyzstan, the 2028 Games in Kazan, all host cities since 2014, kok-boru, eagle hunting, and how to visit.",
   },
 };

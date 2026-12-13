@@ -5,6 +5,8 @@ import { Envelope } from "@phosphor-icons/react/Envelope";
 import { InstagramLogo } from "@phosphor-icons/react/InstagramLogo";
 import { Phone } from "@phosphor-icons/react/Phone";
 import { WhatsappLogo } from "@phosphor-icons/react/WhatsappLogo";
+import { Star } from "@phosphor-icons/react/Star";
+import { TRIPADVISOR_URL } from "@/src/shared/seo/organizationJsonLd";
 import styles from "../Footer.module.scss";
 import { sendGAEvent } from "@next/third-parties/google";
 
@@ -56,6 +58,10 @@ const Footer = () => {
               <a href="https://www.instagram.com/indie_kyrgyz_travel" target="_blank" rel="noopener noreferrer" className={styles.footer__link}>
                 <InstagramLogo size={20} aria-hidden="true" />
                 @indie_kyrgyz_travel
+              </a>
+              <a href={TRIPADVISOR_URL} target="_blank" rel="noopener noreferrer" className={styles.footer__link}>
+                <Star size={20} aria-hidden="true" />
+                Reviews on Tripadvisor
               </a>
             </address>
           </div>

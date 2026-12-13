@@ -1,9 +1,9 @@
 import { StaticImageData } from "next/image";
-import s1 from "@/public/images/tours/kyrgyz/p1.webp";
-import s2 from "@/public/images/son-kul/s3.webp";
+import s1 from "@/public/images/eagle.webp";
+import s2 from "@/public/images/main.webp";
 import s3 from "@/public/images/slide7.webp";
-import s4 from "@/public/images/tours/mountain/p6.webp";
-import s5 from "@/public/images/kyrgyz.webp";
+import s4 from "@/public/images/main2.webp";
+import s5 from "@/public/images/main3.webp";
 import s6 from "@/public/images/slide12.webp";
 import s7 from "@/public/images/kel-suu/k4.webp";
 import s8 from "@/public/images/slide6.webp";

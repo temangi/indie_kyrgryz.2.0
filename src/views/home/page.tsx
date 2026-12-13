@@ -7,7 +7,7 @@ import { Team } from "../../widgets/Team";
 import { FAQ } from "../../widgets/FAQ";
 import { Reviews } from "../../widgets/Reviews";
 import { faqDataHome } from "@/src/features/faq/model/constant";
-import heroImg from "@/public/images/slide11.webp";
+import heroImg from "@/public/images/main4.webp";
 
 const HomePage = () => {
 

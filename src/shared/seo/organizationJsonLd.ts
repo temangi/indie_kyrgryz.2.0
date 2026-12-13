@@ -1,5 +1,8 @@
 import { SITE_ORIGIN } from "./SeoJsonLd";
 
+export const TRIPADVISOR_URL =
+  "https://www.tripadvisor.com/Attraction_Review-g293948-d26347038-Reviews-Indie_Kyrgyz_Travel-Bishkek.html";
+
 /**
  * TravelAgency uses only contacts published on the site.
  * TODO: add postalAddress (street, locality, postal code) when the real office address is published.
@@ -30,6 +33,7 @@ export const TRAVEL_AGENCY_LD = {
   sameAs: [
     "https://www.instagram.com/indie_kyrgyz_travel",
     "https://www.tiktok.com/@indie.kyrgyz.travel",
+    TRIPADVISOR_URL,
     "https://www.youtube.com/watch?v=ibWlBWMoIxU",
   ],
 };
