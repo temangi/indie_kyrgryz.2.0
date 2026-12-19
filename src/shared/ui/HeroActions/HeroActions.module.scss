@@ -1,0 +1,76 @@
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 26px;
+  opacity: 0;
+  animation: heroActionsIn 1s ease 0.85s forwards;
+
+  @media (max-width: 560px) {
+    width: 100%;
+    padding: 0 20px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@keyframes heroActionsIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 190px;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background-color 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    color: #fff;
+  }
+
+  &:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+  }
+}
+
+.whatsapp {
+  background: #25d366;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+
+  &:hover {
+    background: #1ebe5b;
+  }
+}
+
+.primary {
+  background: var(--color-orange);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+}

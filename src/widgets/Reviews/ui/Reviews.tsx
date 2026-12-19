@@ -1,6 +1,7 @@
 import { Star } from "@phosphor-icons/react/dist/ssr/Star";
 import styles from "../Reviews.module.scss";
 import { TRIPADVISOR_URL } from "@/src/shared/seo/organizationJsonLd";
+import { ReviewText } from "./ReviewText";
 
 const REVIEWS = [
   {
@@ -81,7 +82,7 @@ const Reviews = () => {
               </p>
             </div>
             <h3 className={styles.cardTitle}>{review.title}</h3>
-            <p className={styles.text}>{review.text}</p>
+            <ReviewText text={review.text} />
           </article>
         ))}
       </div>

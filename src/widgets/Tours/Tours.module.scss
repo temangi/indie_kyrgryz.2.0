@@ -37,6 +37,7 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   margin-bottom: 40px;
+  border-bottom: 1px solid rgba(79, 123, 107, 0.2);
 }
 
 .navItem {
@@ -50,8 +51,8 @@
   span {
     display: block;
     font-size: 1rem;
-    font-weight: 600;
-    color: #a7a7a7;
+    font-weight: 700;
+    color: #5f7a72;
     transition: color 0.3s ease;
   }
 
@@ -59,7 +60,7 @@
     display: block;
     margin-top: 4px;
     font-size: 12px;
-    color: #b5b5b5;
+    color: #7d918b;
     transition: color 0.3s ease;
   }
 }
@@ -167,7 +168,7 @@
   display: block;
   width: 100%;
   height: 300px;
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
   cursor: pointer;
   text-decoration: none;
@@ -178,62 +179,32 @@
     z-index: 1;
     transition: transform 0.4s ease;
   }
+  // Dark only where the text sits, so the photo stays bright on top.
   &::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, 0.4);
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.05) 0%,
+      rgba(0, 0, 0, 0.15) 40%,
+      rgba(0, 0, 0, 0.72) 100%
+    );
     z-index: 2;
-    transition: background 0.3s ease;
-  }
-
-  .cardBadge {
-    position: absolute;
-    top: 16px;
-    right: 16px;
-    z-index: 4;
-    background: var(--color-orange);
-    color: var(--page-background);
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    letter-spacing: 0.5px;
-  }
-
-  .cardPrice {
-    position: absolute;
-    top: 16px;
-    left: 16px;
-    z-index: 4;
-    background: rgba(49, 90, 81, 0.92);
-    color: var(--page-background);
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.3px;
+    transition: opacity 0.3s ease;
   }
 
   .cardFormat {
     position: absolute;
-    left: 16px;
+    top: 14px;
+    left: 14px;
     z-index: 4;
-    padding: 6px 12px;
+    padding: 5px 12px;
     border-radius: 20px;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.3px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-  }
-
-  .cardFormat_belowPrice {
-    top: 52px;
-  }
-
-  .cardFormat_alone {
-    top: 16px;
   }
 
   .cardFormat_private {
@@ -248,60 +219,53 @@
 
   .cardTag {
     position: absolute;
-    top: 52px;
-    right: 16px;
+    top: 14px;
+    right: 14px;
     z-index: 4;
     background: rgba(255, 255, 255, 0.92);
     color: var(--color-emerald);
-    padding: 4px 10px;
+    padding: 5px 12px;
     border-radius: 20px;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 700;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.3px;
   }
 
   .cardContent {
     position: relative;
     z-index: 3;
     height: 100%;
-    padding: 70px 50px 50px 50px;
+    padding: 22px 24px;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    align-items: center;
-    text-align: center;
+    align-items: flex-start;
+    text-align: left;
+    gap: 6px;
   }
 
   .cardTitle {
-    font-size: clamp(1.05rem, 0.95rem + 0.45vw, 1.4rem);
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    line-height: 1.35;
-    margin-top: 14px;
+    margin: 0;
+    font-size: clamp(1.15rem, 1rem + 0.45vw, 1.45rem);
+    font-weight: 700;
+    line-height: 1.25;
     text-wrap: balance;
-    text-shadow:
-      0 1px 2px rgba(0, 0, 0, 0.35),
-      0 4px 24px rgba(0, 0, 0, 0.35);
-    font-feature-settings: "kern" 1, "liga" 1;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
   }
 
-  .cardButton {
-    background: transparent;
-    border: 1.5px solid var(--page-background);
-    color: var(--page-background);
-    padding: 12px 26px;
-    border-radius: 30px;
-    font-size: 0.9rem;
+  .cardMeta {
+    margin: 0;
+    font-size: 0.95rem;
     font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s ease;
+    color: rgba(255, 254, 248, 0.92);
+  }
 
-    &:hover {
-      background: var(--color-orange);
-      color: var(--page-background);
-      border: 1.5px solid var(--color-orange);
-      text-decoration: none;
-    }
+  .cardCta {
+    margin-top: 6px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #ffd2a8;
+    transition: transform 0.2s ease;
   }
 
   &:hover {
@@ -311,49 +275,25 @@
       .cardImage {
         transform: scale(1.05);
       }
-      &::before {
-        background: rgba(0, 0, 0, 0.5);
+      .cardCta {
+        transform: translateX(4px);
       }
     }
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--color-orange);
+    outline-offset: 3px;
   }
 
   @media (max-width: 480px) {
     height: 260px;
 
     .cardContent {
-      padding: 50px 30px;
+      padding: 18px;
     }
     .cardImage {
       transform: none !important;
-    }
-    .cardBadge {
-      top: 10px;
-      right: 10px;
-      padding: 4px 10px;
-      font-size: 0.7rem;
-    }
-    .cardPrice {
-      top: 10px;
-      left: 10px;
-      padding: 4px 10px;
-      font-size: 0.7rem;
-    }
-    .cardFormat {
-      left: 10px;
-      padding: 4px 10px;
-      font-size: 0.7rem;
-    }
-    .cardFormat_belowPrice {
-      top: 42px;
-    }
-    .cardFormat_alone {
-      top: 10px;
-    }
-    .cardTag {
-      top: 42px;
-      right: 10px;
-      padding: 3px 8px;
-      font-size: 0.65rem;
     }
   }
 }

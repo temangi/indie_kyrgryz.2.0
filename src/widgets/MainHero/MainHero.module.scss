@@ -50,22 +50,41 @@
     opacity: 1 !important;
     will-change: transform;
   }
-  &__logo {
-    position: relative;
-    width: clamp(140px, 16vw, 190px);
-    aspect-ratio: 1041 / 580;
-    margin: 0 0 18px;
-    overflow: hidden;
-    z-index: 2;
-    animation: fadeIn 1s ease forwards;
+  // Darkens the photo so white text stays readable on bright skies.
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.15) 0%,
+      rgba(0, 0, 0, 0.3) 45%,
+      rgba(0, 0, 0, 0.55) 100%
+    );
+    pointer-events: none;
+  }
 
-    img {
-      position: absolute;
-      width: calc(100% * 1600 / 1041);
-      max-width: none;
-      height: auto;
-      left: calc(100% * -232 / 1041);
-      top: calc(100% * -474 / 580);
+  &__facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 18px 0 0;
+    padding: 0 16px;
+    list-style: none;
+    opacity: 0;
+    animation: fadeInUp 1s ease 0.55s forwards;
+
+    li {
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(255, 254, 248, 0.16);
+      border: 1px solid rgba(255, 254, 248, 0.45);
+      backdrop-filter: blur(6px);
+      color: var(--page-background);
+      font-weight: 700;
+      font-size: clamp(0.85rem, 0.8rem + 0.3vw, 1rem);
     }
   }
 
@@ -81,10 +100,11 @@
     width: clamp(300px, 80%, 800px);
     font-size: clamp(2rem, 4vw, 3.5rem);
     color: var(--page-background);
-    text-transform: uppercase;
     text-align: center;
     font-weight: 800;
-    line-height: 1.1;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
     text-shadow: 2px 4px 20px rgba(0, 0, 0, 0.6);
     opacity: 0;
     animation: fadeInUp 1s ease 0.4s forwards;

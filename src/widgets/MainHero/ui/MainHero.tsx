@@ -1,6 +1,5 @@
 import styles from "../MainHero.module.scss";
 import Image, { StaticImageData } from "next/image";
-import logo from "@/public/images/whiteLogo.png";
 import type { ReactNode } from "react";
 
 type MainHeroProps = {
@@ -13,9 +12,22 @@ type MainHeroProps = {
   listingFormat?: "private" | "group";
   /** Describes the photograph. Falls back to the heading. */
   imageAlt?: string;
+  /** Short facts shown as chips under the title, e.g. "7 days", "From $960". */
+  facts?: string[];
+  /** Buttons under the text. */
+  actions?: ReactNode;
 };
 
-const MainHero = ({ title, unTitle, img, titleId, listingFormat, imageAlt }: MainHeroProps) => {
+const MainHero = ({
+  title,
+  unTitle,
+  img,
+  titleId,
+  listingFormat,
+  imageAlt,
+  facts,
+  actions,
+}: MainHeroProps) => {
   return (
     <section className={styles.main}>
       <Image
@@ -28,13 +40,6 @@ const MainHero = ({ title, unTitle, img, titleId, listingFormat, imageAlt }: Mai
         className={styles.main__bg}
       />
       <div className={styles.main__content}>
-        <div className={styles.main__logo}>
-          <Image
-            src={logo}
-            sizes="190px"
-            alt="Indie Kyrgyz Travel logo"
-          />
-        </div>
         <h1 className={styles.main__title} id={titleId}>
           {title}
         </h1>
@@ -55,7 +60,15 @@ const MainHero = ({ title, unTitle, img, titleId, listingFormat, imageAlt }: Mai
             {listingFormat === "group" ? "Group tour" : "Private tour"}
           </p>
         )}
+        {facts && facts.length > 0 && (
+          <ul className={styles.main__facts} aria-label="Tour facts">
+            {facts.map((fact) => (
+              <li key={fact}>{fact}</li>
+            ))}
+          </ul>
+        )}
         {unTitle && <p className={styles.main__desc}>{unTitle}</p>}
+        {actions}
       </div>
     </section>
   );

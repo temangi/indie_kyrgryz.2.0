@@ -2,6 +2,7 @@ import styles from "@/src/widgets/Tours/Tours.module.scss";
 import Link from "next/link";
 import { ITour } from "@/src/widgets/Tours/constants/constants";
 import Image from "next/image";
+import { formatTourPrice } from "@/src/shared/lib/tourPrice";
 
 type ToursCardProps = ITour & {
   showPrice?: boolean;
@@ -20,12 +21,10 @@ export const ToursCard = ({
   showPrice = true,
   listingFormat,
 }: ToursCardProps) => {
-  const priceShown = Boolean(showPrice && price);
-  const formatClass =
-    listingFormat === "group" ? styles.cardFormat_group : styles.cardFormat_private;
-  const formatPosClass = priceShown
-    ? styles.cardFormat_belowPrice
-    : styles.cardFormat_alone;
+  const isTour = href === "tour";
+  const priceLabel =
+    showPrice && price ? formatTourPrice(price) ?? "Price on request" : undefined;
+  const meta = [day, priceLabel].filter(Boolean).join(" · ");
 
   return (
     <div className={styles.cardMain}>
@@ -43,21 +42,25 @@ export const ToursCard = ({
             objectFit: "cover",
           }}
         />
-        <div className={styles.cardBadge}>{day}</div>
-        {tag && <div className={styles.cardTag}>{tag}</div>}
-        {showPrice && price && (
-          <div className={styles.cardPrice}>from {price}</div>
-        )}
         {listingFormat && (
-          <div className={`${styles.cardFormat} ${formatPosClass} ${formatClass}`}>
+          <div
+            className={`${styles.cardFormat} ${
+              listingFormat === "group"
+                ? styles.cardFormat_group
+                : styles.cardFormat_private
+            }`}
+          >
             {listingFormat === "group" ? "Group" : "Private"}
           </div>
         )}
+        {tag && <div className={styles.cardTag}>{tag}</div>}
 
         <div className={styles.cardContent}>
-          <div className={styles.cardHead}>
-            <h3 className={styles.cardTitle}>{title}</h3>
-          </div>
+          <h3 className={styles.cardTitle}>{title}</h3>
+          {meta && <p className={styles.cardMeta}>{meta}</p>}
+          <span className={styles.cardCta} aria-hidden="true">
+            {isTour ? "View tour" : "Read the guide"} →
+          </span>
         </div>
       </Link>
     </div>

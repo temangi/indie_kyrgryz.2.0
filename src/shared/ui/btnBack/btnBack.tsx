@@ -18,10 +18,12 @@ export const BackButton = ({ breadcrumbs }: BackButtonProps) => {
           {breadcrumbs ? (
             <Breadcrumbs items={breadcrumbs} inline />
           ) : null}
-          <button className={styles.backBtn} onClick={() => router.back()}>
-            <span className={styles.arrow}>←</span>
-            <span className={styles.text}>Go Back</span>
-          </button>
+          {breadcrumbs ? null : (
+            <button className={styles.backBtn} onClick={() => router.back()}>
+              <span className={styles.arrow}>←</span>
+              <span className={styles.text}>Go Back</span>
+            </button>
+          )}
         </div>
       </div>
     </div>

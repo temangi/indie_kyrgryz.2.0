@@ -20,6 +20,10 @@ import { linkPlaceMentions } from "@/src/shared/lib/linkPlaceMentions";
 import { tourPageH1 } from "@/src/shared/seo/tourPageHeading";
 import { practicalDetails } from "../model/tourPractical";
 import { TourPractical } from "./TourPractical";
+import { HeroActions } from "@/src/shared/ui/HeroActions/HeroActions";
+import { StickyBookingBar } from "@/src/shared/ui/StickyBookingBar/StickyBookingBar";
+import { formatTourPrice } from "@/src/shared/lib/tourPrice";
+import { whatsappUrlForTour } from "@/src/shared/lib/whatsapp";
 
 const MAX_OPEN_ITINERARY_DAYS = 2;
 
@@ -55,6 +59,15 @@ const HowItGoing = ({ slug }: Props) => {
     slug === GROUP_TOUR_2026_SLUG ? ("group" as const) : ("private" as const);
 
   const seoIntro = getTourSeoIntro(slug);
+  const priceLabel = formatTourPrice(price);
+  const isDayTrips = slug === "day-trips";
+  const heroFacts = isDayTrips
+    ? ["1 day", "Private tour"]
+    : [
+        duration,
+        ...(priceLabel ? [priceLabel] : []),
+        listingFormat === "group" ? "Group tour" : "Private tour",
+      ];
   const pageHeading = tourPageH1(slug, duration, chapter);
   const facts = practicalDetails(slug);
   const linkedPlaces = new Set<string>();
@@ -73,7 +86,18 @@ const HowItGoing = ({ slug }: Props) => {
         title={pageHeading}
         img={slider[0].item}
         imageAlt={`${slider[0].title} — Kyrgyzstan travel with Indie Kyrgyz`}
-        listingFormat={listingFormat}
+        facts={heroFacts}
+        actions={
+          <HeroActions
+            primary={{ label: "Book this tour", book: true }}
+            whatsappHref={whatsappUrlForTour(chapter)}
+          />
+        }
+      />
+      <StickyBookingBar
+        tourName={chapter}
+        price={isDayTrips ? undefined : priceLabel}
+        duration={isDayTrips ? "Day trips from Bishkek" : duration}
       />
       <BackButton
         breadcrumbs={[

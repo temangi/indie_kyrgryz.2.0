@@ -8,6 +8,7 @@ import { FAQ } from "../../widgets/FAQ";
 import { Reviews } from "../../widgets/Reviews";
 import { faqDataHome } from "@/src/features/faq/model/constant";
 import heroImg from "@/public/images/main4.webp";
+import { HeroActions } from "@/src/shared/ui/HeroActions/HeroActions";
 
 const HomePage = () => {
 
@@ -31,6 +32,7 @@ const HomePage = () => {
             Summer 2027 — limited departures; book when you’re ready.
           </>
         }
+        actions={<HeroActions primary={{ label: "See tours", href: "/tours" }} />}
       />
       <Tours />
       <Info />
