@@ -12,11 +12,11 @@ const TOUR_SEO_INTROS: Record<string, string> = {
   "song-kul":
     "Two days in the saddle from Kyzart to Song-Kul Lake, two nights in yurt camps, and a drive back to Bishkek over the Kalmak-Ashuu Pass.",
   "altyn-arashan":
-    "A private trek from Karakol to Ala-Kul and the Altyn-Arashan hot springs. The route starts and ends in Karakol.",
+    "A 4-day trek from Karakol over the Ala-Kul Pass to the Altyn-Arashan valley, with two tent nights and a night by the hot springs.",
   "unique-experience":
     "A 7-day Kyrgyzstan tour with yoga, meditation, horseback riding, and nomadic yurt stays.",
   "4x4-off-road-adventure":
-    "A 10-day private 4x4 expedition across Kyrgyzstan: remote passes, Kel-Suu, nomadic valleys, and local drivers.",
+    "A 10-day 4x4 trip of about 1,900 km on mountain roads: Song-Kul, the Kok-Kyia Valley and Kel-Suu, then Issyk-Kul, Karakol, and Altyn-Arashan.",
   "day-trips":
     "Private day trips from Bishkek to canyons, lakes, and viewpoints, with a return to the city the same day.",
 };

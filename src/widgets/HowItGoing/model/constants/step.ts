@@ -657,7 +657,7 @@ const songKulSLider = [
 const altynArashanSLider = [
   {
     item: altyn,
-    title: "Altyn-Arashan - Ala-kul tour",
+    title: "Ala-Kul and Altyn-Arashan Trek",
     arr: altynTourImgs,
   },
 ];
@@ -674,7 +674,7 @@ const uniqueSLider = [
 const fourXFourSlider = [
   {
     item: off,
-    title: "4x4 OFF-ROAD ADVENTURE TOUR",
+    title: "4x4 Off-Road Adventure Tour",
     arr: offTourImgs,
   },
 ];
@@ -800,11 +800,13 @@ Each riding day covers about 15–20 km at a relaxed pace. Before the start, the
     price: "from 940$",
     duration: "4 days",
     slider: altynArashanSLider,
-    chapter: "Altyn-Arashan - Ala-kul tour",
+    chapter: "Ala-Kul and Altyn-Arashan Trek",
     desc: "Karakol, Karakol Gorge, Sirota Camp, Ala-Kul, Keldike, Altyn-Arashan, Karakol",
-    title: `This 4-day trekking adventure takes you through some of the most scenic mountain landscapes of eastern Kyrgyzstan, combining alpine lakes, high mountain passes, deep gorges, and natural hot springs. Starting and ending in Karakol, the route leads through Karakol Gorge to the famous Ala-Kul Lake, crosses a high-altitude mountain pass, and finishes in the green valley of Altyn-Arashan.
+    title: `This 4-day trek is the classic hiking route above Karakol in eastern Kyrgyzstan. It climbs through Karakol Gorge to the turquoise Ala-Kul Lake at about 3,530 meters, crosses the Ala-Kul Pass at around 3,900 meters, and descends through the Keldike Gorge to the Altyn-Arashan valley and its natural hot springs.
 
-The trek is designed for active travelers who want to experience the raw beauty of the Tien Shan Mountains, enjoy several days of hiking in remote nature, and recover in hot mineral springs after challenging mountain days. This journey offers a balanced mix of physical activity, dramatic scenery, and authentic mountain atmosphere, making it one of the classic trekking routes in the Issyk-Kul region.`,
+Altyn-Arashan lies at roughly 2,600 meters in a valley of spruce forest under the Terskey Ala-Too range. There is no paved road: the valley is reached on foot or by 4WD along a rough track from Ak-Suu village. After two nights in tents at Sirota and Keldike camps, the third night is in a guesthouse or yurt camp in Altyn-Arashan, with time in the hot springs.
+
+The walking days cover about 10–14 km each, with the longest climb on day two. The trek suits active travelers with some hiking experience; no climbing skills are needed. On the last day, a 4WD vehicle takes the group back down to Karakol.`,
   },
   {
     arr: unique,
@@ -830,11 +832,13 @@ This tour is not about physical challenge or constant activity. It is a gentle j
     price: "from 1360$",
     duration: "10 days",
     slider: fourXFourSlider,
-    chapter: "4x4 OFF-ROAD ADVENTURE TOUR",
+    chapter: "4x4 Off-Road Adventure Tour",
     desc: "Bishkek, Kochkor, Kol-Ukok, Song-Kul, Naryn, Kok-Kyia, Kel-Suu, Bokonbaevo, Skazka, Barskoon, Jeti-Oguz, Karakol, Altyn-Arashan, Bishkek",
-    title: `The itinerary covers central and eastern Kyrgyzstan, crossing diverse natural zones and mountain systems. Key regions include Kochkor, Song-Kul, Naryn, Kok-Kyia, Kel-Suu, Issyk-Kul, and Karakol. The route traverses high mountain passes such as Kalmak-Ashuu and remote valleys near the Chinese border, offering dramatic changes in landscapes throughout the journey
+    title: `This 10-day tour covers about 1,900 km of Kyrgyzstan by 4x4, much of it on gravel and dirt roads that ordinary cars cannot manage. From Bishkek, the route heads to Kochkor and the Kol-Ukok gorge, with a hike to the alpine lake Kol-Tor, then crosses the Kalmak-Ashuu Pass to Song-Kul, and continues through Naryn to the Kok-Kyia Valley near the Chinese border, the starting point for Kel-Suu Lake.
 
-This expedition-style tour blends adventure and comfort, combining 4x4 travel with hiking, horseback riding, and cultural encounters. Guests stay in traditional yurts, remote guesthouses, and mountain valleys far from urban areas. The program is well balanced, with active days followed by rest, allowing travelers to experience Kyrgyzstan’s raw nature without extreme physical demands.`,
+The second half of the trip turns east to Issyk-Kul: an eagle hunting demonstration in Bokonbaevo, the red rocks of Skazka Canyon, the Barskoon and Jeti-Oguz valleys, Karakol, and a final night in the Altyn-Arashan valley, which is reached by 4x4 along a rough mountain track.
+
+Compared with our Mountain Adventure tour, this route spends more time on the road and less on foot. The driving is done by experienced local drivers. Short hikes, horse rides, yurt camps, and village guesthouses break up the journey, so no special fitness is needed. Kel-Suu lies in the border zone and needs a permit, which we arrange before the trip.`,
   },
   {
     arr: dayTrips,

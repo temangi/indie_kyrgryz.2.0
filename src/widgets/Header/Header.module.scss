@@ -130,12 +130,27 @@
 .headerMenu {
   display: flex;
   gap: 25px;
+
+  // Small laptops: keep the nav clear of the two header buttons.
+  @media (min-width: 993px) and (max-width: 1150px) {
+    gap: 16px;
+  }
 }
 
 .headerActions {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
+  margin-left: 16px;
+
+  @media (min-width: 993px) and (max-width: 1150px) {
+    gap: 8px;
+
+    .headerButton {
+      padding: 12px 16px;
+    }
+  }
 }
 
 .hamburger {
@@ -255,25 +270,59 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   width: 46px;
   height: 46px;
   padding: 0;
   flex-shrink: 0;
-  background: var(--color-emerald);
-  box-shadow: 0 4px 15px rgba(49, 90, 81, 0.2);
+  background: #25d366;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
   text-decoration: none;
+
+  @media (min-width: 993px) {
+    width: auto;
+    padding: 12px 20px;
+  }
 
   @media (max-width: 992px) {
     width: auto;
     height: auto;
     padding: 10px 18px;
-    gap: 8px;
   }
   &:hover {
-    background: var(--color-emerald);
-    box-shadow: 0 6px 20px rgba(49, 90, 81, 0.35);
-    text-decoration: none; 
+    background: #1ebe5b;
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+    text-decoration: none;
     color: #fff;
+  }
+}
+
+.mobileBar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobileWhatsApp {
+  display: none;
+
+  @media (max-width: 992px) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #25d366;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35);
+    z-index: 10001;
+
+    &:hover,
+    &:focus-visible {
+      background: #1ebe5b;
+      color: #fff;
+    }
   }
 }
 
@@ -283,11 +332,7 @@
 }
 
 .whatsAppLabel {
-  display: none;
-
-  @media (max-width: 992px) {
-    display: inline;
-  }
+  display: inline;
 }
 
 .headerControllersMobile {

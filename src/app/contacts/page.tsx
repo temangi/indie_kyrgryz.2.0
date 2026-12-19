@@ -10,6 +10,7 @@ import { CONTACT_DESCRIPTION, CONTACT_TITLE } from "@/src/shared/seo/pageCopy";
 import { buildWebPageGraph } from "@/src/shared/seo/webPageGraph";
 import { SITE_ORIGIN } from "@/src/shared/seo/SeoJsonLd";
 import { Breadcrumbs } from "@/src/shared/ui/Breadcrumbs";
+import { WhatsAppCta } from "./WhatsAppCta";
 
 const CONTACTS_URL = `${SITE_ORIGIN}/contacts`;
 
@@ -20,11 +21,11 @@ export const metadata = buildPageMetadata({
 });
 
 const CONTACTS = {
-  email: "indiekyrgyztravel@gmail.com",
+  email: "indiekyrgyz@gmail.com",
   phoneDisplay: "+996 555 203 101",
   phoneTel: "+996555203101",
   whatsapp: "https://wa.me/996555203101?text=Hi%20Indie%20Kyrgyz%20Travel",
-  instagram: "https://www.instagram.com/indie_kyrgyz_travel",
+  instagram: "https://www.instagram.com/indie.kyrgyz.travel",
   tiktok: "https://www.tiktok.com/@indie.kyrgyz.travel",
 } as const;
 
@@ -50,21 +51,27 @@ const ContactsPage = () => {
           <p className={styles.kicker}>Get in touch</p>
           <h1>Contacts</h1>
           <p className={styles.lead}>
-            Reach us by email, phone, or your favourite messenger and socials —
-            we usually reply on WhatsApp within the same day.
+            WhatsApp is the fastest way to reach us. Send your dates and what you
+            would like to see, and we will reply with ideas and prices.
           </p>
+          <WhatsAppCta
+            href={CONTACTS.whatsapp}
+            phoneDisplay={CONTACTS.phoneDisplay}
+          />
         </div>
 
         <div className={styles.grid}>
-          <article className={styles.card}>
-            <p className={styles.label}>Email</p>
+          <article className={`${styles.card} ${styles.cardPrimary}`}>
+            <p className={styles.label}>WhatsApp</p>
             <p className={styles.value}>
-              <Envelope className={styles.valueIcon} size={22} aria-hidden="true" />
+              <WhatsappLogo className={styles.valueIcon} size={22} weight="fill" aria-hidden="true" />
               <a
                 className={styles.link}
-                href={`mailto:${CONTACTS.email}`}
+                href={CONTACTS.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                {CONTACTS.email}
+                {CONTACTS.phoneDisplay}
               </a>
             </p>
           </article>
@@ -80,21 +87,6 @@ const ContactsPage = () => {
           </article>
 
           <article className={styles.card}>
-            <p className={styles.label}>WhatsApp</p>
-            <p className={styles.value}>
-              <WhatsappLogo className={styles.valueIcon} size={22} weight="fill" aria-hidden="true" />
-              <a
-                className={styles.link}
-                href={CONTACTS.whatsapp}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Chat on WhatsApp
-              </a>
-            </p>
-          </article>
-
-          <article className={styles.card}>
             <p className={styles.label}>Instagram</p>
             <p className={styles.value}>
               <InstagramLogo className={styles.valueIcon} size={22} aria-hidden="true" />
@@ -104,7 +96,7 @@ const ContactsPage = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                @indie_kyrgyz_travel
+                @indie.kyrgyz.travel
               </a>
             </p>
           </article>
@@ -123,6 +115,19 @@ const ContactsPage = () => {
               </a>
             </p>
           </article>
+
+          <article className={styles.card}>
+            <p className={styles.label}>Email</p>
+            <p className={styles.value}>
+              <Envelope className={styles.valueIcon} size={22} aria-hidden="true" />
+              <a
+                className={styles.link}
+                href={`mailto:${CONTACTS.email}`}
+              >
+                {CONTACTS.email}
+              </a>
+            </p>
+          </article>
         </div>
 
         <p className={styles.seoBlock}>
@@ -134,8 +139,8 @@ const ContactsPage = () => {
         </p>
 
         <p className={styles.note}>
-          For tour requests you can also use the booking form on the homepage — we
-          will get back to you with options and availability.
+          Prefer email? Write to us any time, or use the booking form on the
+          homepage. For the quickest answer, message us on WhatsApp.
         </p>
       </div>
     </section>

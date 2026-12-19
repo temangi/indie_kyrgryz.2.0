@@ -38,7 +38,7 @@ export async function POST(req: Request) {
 
     const mailOptions = {
       from: emailUser,
-      to: "indiekyrgyztravel@gmail.com, baktybekovanuar@gmail.com",
+      to: "indiekyrgyz@gmail.com, baktybekovanuar@gmail.com",
       subject: subject,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; border: 1px solid #e0ecea; border-radius: 12px; overflow: hidden;">

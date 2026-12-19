@@ -18,7 +18,7 @@ export const TRAVEL_AGENCY_LD = {
   description:
     "Indie Kyrgyz Travel plans private and small-group tours in Kyrgyzstan, including trekking, horse trips, and nomadic stays.",
   telephone: "+996555203101",
-  email: "indiekyrgyztravel@gmail.com",
+  email: "indiekyrgyz@gmail.com",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Bishkek",
@@ -34,11 +34,11 @@ export const TRAVEL_AGENCY_LD = {
     "@type": "ContactPoint",
     contactType: "customer support",
     telephone: "+996555203101",
-    email: "indiekyrgyztravel@gmail.com",
+    email: "indiekyrgyz@gmail.com",
     availableLanguage: "en",
   },
   sameAs: [
-    "https://www.instagram.com/indie_kyrgyz_travel",
+    "https://www.instagram.com/indie.kyrgyz.travel",
     "https://www.tiktok.com/@indie.kyrgyz.travel",
     TRIPADVISOR_URL,
     "https://www.youtube.com/watch?v=ibWlBWMoIxU",

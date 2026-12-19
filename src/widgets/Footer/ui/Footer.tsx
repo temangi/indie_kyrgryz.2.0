@@ -6,6 +6,7 @@ import { InstagramLogo } from "@phosphor-icons/react/InstagramLogo";
 import { Phone } from "@phosphor-icons/react/Phone";
 import { WhatsappLogo } from "@phosphor-icons/react/WhatsappLogo";
 import { Star } from "@phosphor-icons/react/Star";
+import { AirplaneTilt } from "@phosphor-icons/react/AirplaneTilt";
 import { TRIPADVISOR_URL } from "@/src/shared/seo/organizationJsonLd";
 import styles from "../Footer.module.scss";
 import { sendGAEvent } from "@next/third-parties/google";
@@ -51,17 +52,21 @@ const Footer = () => {
                 <Phone size={20} aria-hidden="true" />
                 +996 555 203 101
               </a>
-              <a href="mailto:indiekyrgyztravel@gmail.com" className={styles.footer__link}>
-                <Envelope size={20} aria-hidden="true" />
-                indiekyrgyztravel@gmail.com
-              </a>
-              <a href="https://www.instagram.com/indie_kyrgyz_travel" target="_blank" rel="noopener noreferrer" className={styles.footer__link}>
+              <a href="https://www.instagram.com/indie.kyrgyz.travel" target="_blank" rel="noopener noreferrer" className={styles.footer__link}>
                 <InstagramLogo size={20} aria-hidden="true" />
-                @indie_kyrgyz_travel
+                @indie.kyrgyz.travel
               </a>
+              <Link href="/kyrgyzstan-tours-from-singapore" className={styles.footer__link}>
+                <AirplaneTilt size={20} aria-hidden="true" />
+                Traveling from Singapore
+              </Link>
               <a href={TRIPADVISOR_URL} target="_blank" rel="noopener noreferrer" className={styles.footer__link}>
                 <Star size={20} aria-hidden="true" />
                 Reviews on Tripadvisor
+              </a>
+              <a href="mailto:indiekyrgyz@gmail.com" className={styles.footer__link}>
+                <Envelope size={20} aria-hidden="true" />
+                indiekyrgyz@gmail.com
               </a>
             </address>
           </div>

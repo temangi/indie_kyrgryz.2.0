@@ -1,0 +1,100 @@
+.whereToGo {
+  margin: 56px 0 40px;
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid rgba(79, 123, 107, 0.16);
+  background: rgba(255, 254, 248, 0.85);
+  color: #315a51;
+
+  @media (max-width: 600px) {
+    margin-top: 40px;
+    padding: 20px 14px;
+  }
+
+  h2 {
+    margin: 0 0 12px;
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    line-height: 1.25;
+  }
+}
+
+.intro {
+  margin: 0 0 28px;
+  max-width: 760px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.places {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+
+  @media (max-width: 760px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.place {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid rgba(79, 123, 107, 0.14);
+  background: var(--page-background);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+
+  @media (max-width: 600px) {
+    padding: 16px;
+  }
+
+  &:hover {
+    border-color: rgba(49, 90, 81, 0.28);
+    box-shadow: 0 10px 28px rgba(49, 90, 81, 0.08);
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.3;
+    color: var(--color-emerald);
+  }
+
+  p {
+    margin: 0;
+    flex: 1;
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+}
+
+.placeLink {
+  align-self: flex-start;
+  color: var(--color-orange);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    border-bottom-color: currentColor;
+  }
+}
+
+.outro {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.7;
+
+  a {
+    color: var(--color-orange);
+    font-weight: 700;
+  }
+}

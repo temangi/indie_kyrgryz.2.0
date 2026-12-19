@@ -1,5 +1,6 @@
 import aboutStyles from "../about/about.module.scss";
 import tourStyles from "@/src/widgets/Tours/Tours.module.scss";
+import styles from "./destinations.module.scss";
 import { SeoJsonLd } from "@/src/shared/seo/SeoJsonLd";
 import { buildPageMetadata } from "@/src/shared/seo/pageMeta";
 import {
@@ -92,26 +93,31 @@ export default function DestinationsPage() {
           </div>
 
           <section
-            className={aboutStyles.seoSection}
+            className={styles.whereToGo}
             aria-labelledby="where-to-go-heading"
           >
             <h2 id="where-to-go-heading">Where to go in Kyrgyzstan</h2>
-            <p>
+            <p className={styles.intro}>
               Kyrgyzstan is a mountain country: more than 90 percent of it lies in
               the Tien Shan and the Pamir-Alay. Most trips combine
               a lake, a high pasture, and a night in a yurt. These are the places
               our routes visit most often.
             </p>
-            {PLACE_SUMMARIES.map((place) => (
-              <div key={place.slug}>
-                <h3>{place.heading}</h3>
-                <p>
-                  {place.text}{" "}
-                  <Link href={`/destination/${place.slug}`}>{place.link}</Link>
-                </p>
-              </div>
-            ))}
-            <p>
+            <ul className={styles.places}>
+              {PLACE_SUMMARIES.map((place) => (
+                <li key={place.slug} className={styles.place}>
+                  <h3>{place.heading}</h3>
+                  <p>{place.text}</p>
+                  <Link
+                    href={`/destination/${place.slug}`}
+                    className={styles.placeLink}
+                  >
+                    {place.link}{"\u00a0→"}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className={styles.outro}>
               Want to see several of these places in one trip?{" "}
               <Link href="/tours">Compare our Kyrgyzstan tours</Link>.
             </p>

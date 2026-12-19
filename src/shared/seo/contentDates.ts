@@ -6,11 +6,12 @@
 export const PAGE_LAST_MODIFIED = {
   "/": "2026-11-12",
   "/tours": "2026-11-12",
-  "/destinations": "2026-12-13",
+  "/destinations": "2026-12-19",
+  "/kyrgyzstan-tours-from-singapore": "2026-12-19",
   "/about": "2026-11-12",
   "/team": "2026-11-12",
-  "/contacts": "2026-11-12",
-  "/privacy-policy": "2026-04-29",
+  "/contacts": "2026-12-19",
+  "/privacy-policy": "2026-12-19",
   tour: "2026-11-12",
   destination: "2026-11-12",
 } as const;
@@ -23,6 +24,8 @@ export const PAGE_LAST_MODIFIED = {
 export const TOUR_LAST_MODIFIED: Record<string, string> = {
   "kyrgyzstan-kazakhstan": "2026-12-13",
   "song-kul": "2026-12-13",
+  "altyn-arashan": "2026-12-19",
+  "4x4-off-road-adventure": "2026-12-19",
 };
 
 export const DESTINATION_LAST_MODIFIED: Record<string, string> = {

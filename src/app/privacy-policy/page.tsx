@@ -38,7 +38,7 @@ them does not stop you from emailing or messaging us.
 
 We keep request details only as long as we need them for the conversation, the
 booking, and legal obligations. You can ask us to show, correct, or delete your
-data. Write to indiekyrgyztravel@gmail.com. This applies to visitors from any
+data. Write to indiekyrgyz@gmail.com. This applies to visitors from any
 country, including the European Economic Area and the United States. Sending a
 request does not create a booking until we confirm availability, price, and dates
 in writing, usually by email or WhatsApp.
@@ -108,8 +108,8 @@ const PrivacyPolicyPage = () => {
           <h2>Contact</h2>
           <p>
             For privacy requests, contact us at:{" "}
-            <a href="mailto:indiekyrgyztravel@gmail.com">
-              indiekyrgyztravel@gmail.com
+            <a href="mailto:indiekyrgyz@gmail.com">
+              indiekyrgyz@gmail.com
             </a>
           </p>
 

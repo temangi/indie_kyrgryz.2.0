@@ -44,6 +44,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/kyrgyzstan-tours-from-singapore`,
+      lastModified: lastModifiedDate(
+        PAGE_LAST_MODIFIED["/kyrgyzstan-tours-from-singapore"],
+      ),
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/contacts`,
       lastModified: lastModifiedDate(PAGE_LAST_MODIFIED["/contacts"]),
       changeFrequency: "monthly" as const,

@@ -13,6 +13,12 @@ import { usePathname } from "next/navigation";
 import { WhatsappLogo } from "@phosphor-icons/react/WhatsappLogo";
 import logoS from "@/public/images/logo.png";
 import { navSocialLinks } from "./nav";
+import { sendGAEvent } from "@next/third-parties/google";
+
+const WHATSAPP_URL =
+  "https://wa.me/996555203101?text=Hi%20Indie%20Kyrgyz%20Travel";
+
+const trackWhatsApp = () => sendGAEvent("event", "whatsapp_click");
 
 const Header = () => {
   const pathname = usePathname();
@@ -21,13 +27,10 @@ const Header = () => {
   const closeBurger = useOpenBurgerStore((state) => state.closeModal);
   const openBurger = useOpenBurgerStore((state) => state.openModal);
   /** Generic CTA when there is no single packaged tour on the page */
-  const useSignUpLabel =
-    pathname === "/" ||
-    pathname === "/tours" ||
-    pathname === "/about" ||
-    pathname === "/contacts" ||
-    pathname === "/privacy-policy";
+  const useSignUpLabel = !pathname?.startsWith("/tour/");
   const buttonText = useSignUpLabel ? "Sign up for a tour" : "Book this tour";
+  /** Desktop bar is tight, so the booking button gets a shorter label there. */
+  const desktopButtonText = useSignUpLabel ? "Book a tour" : "Book this tour";
 
   useEffect(() => {
     if (isOpenBurger) {
@@ -65,39 +68,53 @@ const Header = () => {
               <div className={styles.headerControllersWrapper}>
                 <Navigation />
                 <div className={styles.headerActions}>
+                  <Link
+                    href={WHATSAPP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${styles.headerButton} ${styles.whatsAppButton}`}
+                    aria-label="WhatsApp"
+                    onClick={trackWhatsApp}
+                  >
+                    <WhatsappLogo size={22} weight="fill" aria-hidden="true" />
+                    <span className={styles.whatsAppLabel}>WhatsApp</span>
+                  </Link>
                   <button
                     type="button"
                     className={styles.headerButton}
                     onClick={() => openModal()}
                   >
                     <span className={styles.headerButtonLink}>
-                      {buttonText}
+                      {desktopButtonText}
                     </span>
                   </button>
-                  <Link
-                    href="https://wa.me/996555203101?text=Hi%20Indie%20Kyrgyz%20Travel"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`${styles.headerButton} ${styles.whatsAppButton}`}
-                    aria-label="WhatsApp"
-                  >
-                    <WhatsappLogo size={22} weight="fill" aria-hidden="true" />
-                    <span className={styles.whatsAppLabel}>WhatsApp</span>
-                  </Link>
                 </div>
               </div>
             </div>
-            <button
-              type="button"
-              className={`${styles.hamburger} ${styles["hamburger--slider"]} ${isOpenBurger ? styles["is-active"] : ""}`}
-              onClick={() => (isOpenBurger ? closeBurger() : openBurger())}
-              aria-label="Toggle navigation"
-              aria-expanded={isOpenBurger}
-            >
-              <span className={styles["hamburger-box"]}>
-                <span className={styles["hamburger-inner"]}></span>
-              </span>
-            </button>
+            <div className={styles.mobileBar}>
+              {/* Always visible on phones, next to the menu button. */}
+              <Link
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.mobileWhatsApp}
+                aria-label="Message us on WhatsApp"
+                onClick={trackWhatsApp}
+              >
+                <WhatsappLogo size={26} weight="fill" aria-hidden="true" />
+              </Link>
+              <button
+                type="button"
+                className={`${styles.hamburger} ${styles["hamburger--slider"]} ${isOpenBurger ? styles["is-active"] : ""}`}
+                onClick={() => (isOpenBurger ? closeBurger() : openBurger())}
+                aria-label="Toggle navigation"
+                aria-expanded={isOpenBurger}
+              >
+                <span className={styles["hamburger-box"]}>
+                  <span className={styles["hamburger-inner"]}></span>
+                </span>
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -150,6 +167,17 @@ const Header = () => {
                 </Link>
               ))}
             </nav>
+            <Link
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${styles.headerButton} ${styles.whatsAppButton}`}
+              aria-label="WhatsApp"
+              onClick={trackWhatsApp}
+            >
+              <WhatsappLogo size={22} weight="fill" aria-hidden="true" />
+              <span className={styles.whatsAppLabel}>WhatsApp</span>
+            </Link>
             <button
               type="button"
               className={styles.headerButton}
@@ -159,16 +187,6 @@ const Header = () => {
                 {buttonText}
               </span>
             </button>
-            <Link
-              href="https://wa.me/996555203101?text=Hi%20Indie%20Kyrgyz%20Travel"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`${styles.headerButton} ${styles.whatsAppButton}`}
-              aria-label="WhatsApp"
-            >
-              <WhatsappLogo size={22} weight="fill" aria-hidden="true" />
-              <span className={styles.whatsAppLabel}>WhatsApp</span>
-            </Link>
           </footer>
         </div>
       </div>

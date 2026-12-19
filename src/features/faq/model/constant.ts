@@ -19,6 +19,11 @@ We will help you not just see Kyrgyzstan, but truly feel it.`,
   },
 
   {
+    question: "I am traveling from Singapore. Do I need a visa?",
+    answer: `No. According to Singapore's Ministry of Foreign Affairs, Singapore citizens can visit Kyrgyzstan without a visa for up to 30 days within any 60-day period, and Kazakhstan is visa-free for up to 30 days.
+There is no direct flight, so most guests connect once, for example in Almaty, Dubai, or Istanbul. Our page "Kyrgyzstan tours from Singapore" covers flights, seasons, and which tour fits your dates.`,
+  },
+  {
     question: "Can you travel with children?",
     answer: `Yes, families with children are welcome. We offer family-friendly tours designed for all ages.
 Please contact us for more information.`,

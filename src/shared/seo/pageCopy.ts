@@ -25,7 +25,12 @@ export const TEAM_DESCRIPTION =
 export const CONTACT_TITLE =
   "Contact Indie Kyrgyz Travel | Plan Your Kyrgyzstan Tour";
 export const CONTACT_DESCRIPTION =
-  "Contact Indie Kyrgyz Travel in Bishkek by email, phone, or WhatsApp to plan a private Kyrgyzstan tour. We reply the same day with a route outline.";
+  "Contact Indie Kyrgyz Travel on WhatsApp to plan a private Kyrgyzstan tour. Send your dates and we reply the same day with a route outline.";
+
+export const SINGAPORE_TITLE =
+  "Kyrgyzstan Tours from Singapore: Visa, Flights, Best Time";
+export const SINGAPORE_DESCRIPTION =
+  "Kyrgyzstan tours for travelers from Singapore: visa-free for 30 days, one-stop flights via Almaty, June to September season, and 3- to 10-day routes.";
 
 export const PRIVACY_TITLE = "Indie Kyrgyz Travel Privacy Policy for Tour Guests";
 export const PRIVACY_DESCRIPTION =
@@ -70,7 +75,7 @@ export const TOUR_META: Record<string, PageMeta> = {
   "altyn-arashan": {
     title: "4-Day Altyn-Arashan and Ala-Kul Trek | Indie Kyrgyz Travel",
     description:
-      "4-day Altyn-Arashan and Ala-Kul trek from $940: an alpine lake, a high mountain pass, and hot springs. The route starts and ends in Karakol.",
+      "4-day trek from Karakol from $940: Ala-Kul Lake at 3,530 m, the Ala-Kul Pass, and a night by the Altyn-Arashan hot springs at about 2,600 m.",
   },
   "unique-experience": {
     title: "Unique Experience Kyrgyzstan Tour | Indie Kyrgyz Travel",
@@ -78,9 +83,9 @@ export const TOUR_META: Record<string, PageMeta> = {
       "7-day Unique Experience tour from $1,290: horseback riding, hot springs, yurt stays, yoga, and quiet days in the mountains of Kyrgyzstan with guides.",
   },
   "4x4-off-road-adventure": {
-    title: "4x4 Kyrgyzstan Adventure Tour | Indie Kyrgyz Travel",
+    title: "10-Day 4x4 Off-Road Tour of Kyrgyzstan | Indie Kyrgyz Travel",
     description:
-      "10-day 4x4 tour of Kyrgyzstan from $1,360: remote mountain passes, Kel-Suu, nomadic valleys, and experienced local drivers in the Tien Shan.",
+      "10-day 4x4 off-road tour from $1,360: about 1,900 km of mountain roads to Song-Kul, Kel-Suu near the Chinese border, Issyk-Kul and Altyn-Arashan.",
   },
   "day-trips": {
     title: "Day Trips from Bishkek, Kyrgyzstan | Indie Kyrgyz Travel",

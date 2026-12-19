@@ -8,7 +8,6 @@ import {
 } from "@/src/shared/model/useModalStore";
 import { usePathname } from "next/navigation";
 import insta from "@/public/images/insta.svg";
-import whats from "@/public/images/whats.svg";
 import tiktok from "@/public/images/tiktok.svg";
 import youtube from "@/public/images/youtube.svg";
 
@@ -21,14 +20,10 @@ const navLinks = [
   { href: "/contacts", label: "Contacts" },
 ];
 
+// WhatsApp has its own green button in the menu, so it is not repeated here.
 export const navSocialLinks = [
   {
-    href: "https://wa.me/996555203101?text=Hi%20Indie%20Kyrgyz%20Travel",
-    icon: whats,
-    label: "WhatsApp",
-  },
-  {
-    href: "https://www.instagram.com/indie_kyrgyz_travel",
+    href: "https://www.instagram.com/indie.kyrgyz.travel",
     icon: insta,
     label: "Instagram",
   },

@@ -52,14 +52,16 @@ const nextConfig: NextConfig = {
       // -------------------------------------------------------
       // 🔴 404 страницы — исправляем срочно
       // -------------------------------------------------------
+      // Plural typo of a destination URL, e.g. /destinations/world-nomad-games.
+      // Google still crawls it, so send it to the matching guide.
       {
-        source: "/destinations/world-nomad-games",
-        destination: "/tours",
-        statusCode: 301, // 301 — Google передаёт SEO-вес на новый URL
+        source: "/destinations/:slug",
+        destination: "/destination/:slug",
+        statusCode: 301,
       },
       {
         source: "/destination", // пустой путь без slug
-        destination: "/tours",
+        destination: "/destinations",
         statusCode: 301,
       },
 
@@ -80,6 +82,13 @@ const nextConfig: NextConfig = {
       {
         source: "/tour/8",
         destination: "/tour/song-kul", // ← поменяйте на реальный slug
+        statusCode: 301,
+      },
+      // Other old numeric tour URLs (GSC reports /tour/5 as 404). Their old
+      // tour is unknown, so send them to the tour list.
+      {
+        source: "/tour/:id(\\d{1,2})",
+        destination: "/tours",
         statusCode: 301,
       },
 
